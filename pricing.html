@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership Pricing | LXD Guild</title>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="/css/header-membership.css" />
+  <link rel="stylesheet" href="/css/member-pages.css" />
+  <link rel="stylesheet" href="/css/pricing.css" />
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+
+    <a class="brand" href="https://lxdguild.com/">
+      <img src="https://lxdguild.com/img/z-1.webp" alt="LXD Guild Logo" />
+      <strong style="display:none;" id="logoFallback">LXD Guild</strong>
+    </a>
+
+    <ul class="nav" id="desktopNav">
+      <li><a class="nav-link" href="https://lxdguild.com/">HOME</a></li>
+      <li><a class="nav-link" href="https://lxdguild.com/about.html">LXDVERSE</a></li>
+
+      <li class="has-dd mega">
+        <a class="nav-link" href="#" data-dd="academy">ACADEMY <span class="caret"></span></a>
+
+        <div class="dropdown mega-menu">
+          <div class="mega-grid">
+            <div class="mega-col">
+              <div class="mega-title">Explore Academy</div>
+              <div class="mega-rule"></div>
+              <a class="mega-link" href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>
+            </div>
+
+            <div class="mega-col">
+              <div class="mega-title">Our Courses</div>
+              <div class="mega-rule"></div>
+              <a class="mega-link" href="https://lxdguildacademy.com/camtasia/">Camtasia</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/storyline/">Storyline 360</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/vyond/">Vyond</a>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li><a class="nav-link" href="https://lxdguild.com/events.html">EVENTS</a></li>
+      <li><a class="nav-link" href="https://lxdguild.com/contact.html">CONTACT</a></li>
+      <li><a class="nav-link" href="/tools-resources.html">TOOLS & RESOURCES</a></li>
+    </ul>
+
+    <div class="header-actions" id="site-header-auth"></div>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu" type="button">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-inner">
+      <ul class="m-nav">
+        <li class="m-item m-plain"><a href="https://lxdguild.com/">HOME</a></li>
+        <li class="m-item m-plain"><a href="https://lxdguild.com/about.html">LXDVERSE</a></li>
+
+        <li class="m-item">
+          <button class="m-head" type="button" data-mdd="academy">
+            ACADEMY <span class="caret"></span>
+          </button>
+          <div class="m-links">
+            <a href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>
+            <a href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>
+            <a href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>
+            <a href="https://lxdguildacademy.com/camtasia/">Camtasia</a>
+            <a href="https://lxdguildacademy.com/storyline/">Storyline 360</a>
+            <a href="https://lxdguildacademy.com/vyond/">Vyond</a>
+          </div>
+        </li>
+
+        <li class="m-item m-plain"><a href="https://lxdguild.com/events.html">EVENTS</a></li>
+        <li class="m-item m-plain"><a href="https://lxdguild.com/contact.html">CONTACT</a></li>
+        <li class="m-item m-plain"><a href="/tools-resources.html">TOOLS & RESOURCES</a></li>
+
+        <li id="mobile-header-auth-slot"></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="pricing-dark-theme-wrapper">
+  <main class="pricing-main-wrapper">
+    <header class="pricing-hero">
+      <h1>Membership Plans</h1>
+      <p>Free members can access the free library. Pro members unlock everything.</p>
+    </header>
+
+    <div class="pricing-grid">
+      <!-- Left Column -->
+      <div class="pricing-left">
+        <!-- Upgrade Info Card -->
+        <div class="p-card upgrade-card">
+          <span class="p-badge">RECOMMENDED</span>
+          <h2>Upgrade to Pro</h2>
+          <p>Get full access to all premium tools, templates, and resources with an annual plan.</p>
+          
+          <div class="p-feature-mini">
+            <div class="p-icon-box">
+               <span class="material-symbols-outlined">auto_awesome</span>
+            </div>
+            <div class="p-feature-text">
+               <h4>Premium Templates</h4>
+               <p>Over 500+ curated assets</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonial Card -->
+        <div class="p-card testimonial-card">
+          <p class="quote">"The level of detail in the Luminous library has completely transformed our workflow. It's an essential resource for our design team."</p>
+          <div class="author">
+            <img src="https://ui-avatars.com/api/?name=Marcus+Chen&background=0D8BFF&color=fff" alt="Marcus Chen"/>
+            <span class="author-name">Marcus Chen, Design Lead</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column (Checkout Card) -->
+      <div class="pricing-right">
+        <div class="p-card checkout-card">
+          <div class="checkout-header">
+             <div class="plan-name">Annual Plan</div>
+             <div class="plan-price-row">
+               <div class="plan-price">₹499 <span class="interval">/ year</span></div>
+               <div class="save-badge"><span class="material-symbols-outlined">sell</span> SAVE 60%</div>
+             </div>
+          </div>
+
+          <ul class="p-checklist">
+            <li><span class="material-symbols-outlined">check_circle</span> Access all premium resources</li>
+            <li><span class="material-symbols-outlined">check_circle</span> Download full resource library</li>
+            <li><span class="material-symbols-outlined">check_circle</span> Keep access after logging in again</li>
+            <li><span class="material-symbols-outlined">check_circle</span> Commercial usage license included</li>
+          </ul>
+
+          <button id="buy-pro-btn" class="p-checkout-btn">Login to Upgrade</button>
+          <p id="pricing-status" class="pricing-status"></p>
+          <p class="p-secure-text">Secure checkout powered by Razorpay.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="pricing-faq">
+      <div class="faq-col">
+         <h4>Can I cancel anytime?</h4>
+         <p>Yes, your subscription can be managed from your account settings. You will retain access until the end of your billing cycle.</p>
+      </div>
+      <div class="faq-col">
+         <h4>Multiple users?</h4>
+         <p>The Annual Plan is for individual creators. For team pricing, please contact our support team for a custom quote.</p>
+      </div>
+      <div class="faq-col">
+         <h4>New resources?</h4>
+         <p>We update the library weekly with new templates, icons, and UI components curated by our world-class design team.</p>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script type="module" src="/js/header.js"></script>
+<!--<script type="module" src="/js/supabaseClient.js"></script>-->
+<script type="module" src="/js/pricing.js"></script>
+</body>
+</html>

@@ -1,0 +1,406 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--  <meta charset="UTF-8" />-->
+<!--  <meta name="viewport" content="width=device-width, initial-scale=1.0" />-->
+<!--  <title>Profile | LXD Guild</title>-->
+<!--  <link rel="stylesheet" href="/css/header-membership.css" />-->
+<!--  <link rel="stylesheet" href="/css/member-pages.css" />-->
+<!--</head>-->
+<!--<body data-auth="true">-->
+
+<!-- paste header markup here -->
+<!--<header class="site-header" id="siteHeader">-->
+<!--  <div class="header-inner">-->
+
+<!--    <a class="brand" href="https://lxdguild.com/">-->
+<!--      <img src="https://lxdguild.com/img/z-1.webp" alt="LXD Guild Logo" />-->
+<!--      <strong style="display:none;" id="logoFallback">LXD Guild</strong>-->
+<!--    </a>-->
+
+<!--    <ul class="nav" id="desktopNav">-->
+<!--      <li><a class="nav-link" href="https://lxdguild.com/">HOME</a></li>-->
+<!--      <li><a class="nav-link" href="https://lxdguild.com/about.html">LXDVERSE</a></li>-->
+
+<!--      <li class="has-dd mega">-->
+<!--        <a class="nav-link" href="#" data-dd="academy">ACADEMY <span class="caret"></span></a>-->
+
+<!--        <div class="dropdown mega-menu">-->
+<!--          <div class="mega-grid">-->
+<!--            <div class="mega-col">-->
+<!--              <div class="mega-title">Explore Academy</div>-->
+<!--              <div class="mega-rule"></div>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>-->
+<!--            </div>-->
+
+<!--            <div class="mega-col">-->
+<!--              <div class="mega-title">Our Courses</div>-->
+<!--              <div class="mega-rule"></div>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/camtasia/">Camtasia</a>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/storyline/">Storyline 360</a>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/vyond/">Vyond</a>-->
+<!--            </div>-->
+<!--          </div>-->
+<!--        </div>-->
+<!--      </li>-->
+
+<!--      <li><a class="nav-link" href="https://lxdguild.com/events.html">EVENTS</a></li>-->
+<!--      <li><a class="nav-link" href="https://lxdguild.com/contact.html">CONTACT</a></li>-->
+<!--      <li><a class="nav-link" href="/tools-resources.html">TOOLS & RESOURCES</a></li>-->
+<!--    </ul>-->
+
+<!--    <div class="header-actions" id="site-header-auth"></div>-->
+
+<!--    <button class="hamburger" id="hamburger" aria-label="Open menu" type="button">-->
+<!--      <span></span><span></span><span></span>-->
+<!--    </button>-->
+<!--  </div>-->
+
+<!--  <div class="mobile-drawer" id="mobileDrawer">-->
+<!--    <div class="mobile-inner">-->
+<!--      <ul class="m-nav">-->
+<!--        <li class="m-item m-plain"><a href="https://lxdguild.com/">HOME</a></li>-->
+<!--        <li class="m-item m-plain"><a href="https://lxdguild.com/about.html">LXDVERSE</a></li>-->
+
+<!--        <li class="m-item">-->
+<!--          <button class="m-head" type="button" data-mdd="academy">-->
+<!--            ACADEMY <span class="caret"></span>-->
+<!--          </button>-->
+<!--          <div class="m-links">-->
+<!--            <a href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>-->
+<!--            <a href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>-->
+<!--            <a href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>-->
+<!--            <a href="https://lxdguildacademy.com/camtasia/">Camtasia</a>-->
+<!--            <a href="https://lxdguildacademy.com/storyline/">Storyline 360</a>-->
+<!--            <a href="https://lxdguildacademy.com/vyond/">Vyond</a>-->
+<!--          </div>-->
+<!--        </li>-->
+
+<!--        <li class="m-item m-plain"><a href="https://lxdguild.com/events.html">EVENTS</a></li>-->
+<!--        <li class="m-item m-plain"><a href="https://lxdguild.com/contact.html">CONTACT</a></li>-->
+<!--        <li class="m-item m-plain"><a href="/tools-resources.html">TOOLS & RESOURCES</a></li>-->
+
+<!--        <li id="mobile-header-auth-slot"></li>-->
+<!--      </ul>-->
+<!--    </div>-->
+<!--  </div>-->
+<!--</header>-->
+<!--<main class="container page-section">-->
+<!--  <div class="info-card">-->
+<!--    <h1>Profile</h1>-->
+
+<!--    <form id="profile-form">-->
+<!--      <div class="input-group">-->
+<!--        <label>Full Name</label>-->
+<!--        <input type="text" name="full_name" required />-->
+<!--      </div>-->
+
+<!--      <div class="input-group">-->
+<!--        <label>Email</label>-->
+<!--        <input type="email" name="email" disabled />-->
+<!--      </div>-->
+
+<!--      <div class="input-group">-->
+<!--        <label>Membership Type</label>-->
+<!--        <input type="text" name="membership_type" disabled />-->
+<!--      </div>-->
+
+<!--      <button type="submit" class="primary-btn">Save Profile</button>-->
+<!--    </form>-->
+<!--  </div>-->
+<!--</main>-->
+
+<!--<script type="module" src="/js/guard.js"></script>-->
+<!--<script type="module" src="/js/header.js"></script>-->
+<!--<script type="module" src="/js/auth.js"></script>-->
+<!--</body>-->
+<!--</html>-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile | LXD Guild</title>
+  <link rel="stylesheet" href="/css/header-membership.css" />
+  <link rel="stylesheet" href="/css/member-pages.css" />
+</head>
+<body data-auth="true">
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+
+    <a class="brand" href="https://lxdguild.com/">
+      <img src="https://lxdguild.com/img/z-1.webp" alt="LXD Guild Logo" />
+      <strong style="display:none;" id="logoFallback">LXD Guild</strong>
+    </a>
+
+    <ul class="nav" id="desktopNav">
+      <li><a class="nav-link" href="https://lxdguild.com/">HOME</a></li>
+      <li><a class="nav-link" href="https://lxdguild.com/about.html">LXDVERSE</a></li>
+
+      <li class="has-dd mega">
+        <a class="nav-link" href="#" data-dd="academy">ACADEMY <span class="caret"></span></a>
+
+        <div class="dropdown mega-menu">
+          <div class="mega-grid">
+            <div class="mega-col">
+              <div class="mega-title">Explore Academy</div>
+              <div class="mega-rule"></div>
+              <a class="mega-link" href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>
+            </div>
+
+            <div class="mega-col">
+              <div class="mega-title">Our Courses</div>
+              <div class="mega-rule"></div>
+              <a class="mega-link" href="https://lxdguildacademy.com/camtasia/">Camtasia</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/storyline/">Storyline 360</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/vyond/">Vyond</a>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li><a class="nav-link" href="https://lxdguild.com/events.html">EVENTS</a></li>
+      <li><a class="nav-link" href="https://lxdguild.com/contact.html">CONTACT</a></li>
+      <li><a class="nav-link" href="/tools-resources.html">TOOLS & RESOURCES</a></li>
+    </ul>
+
+    <div class="header-actions" id="site-header-auth"></div>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu" type="button">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-inner">
+      <ul class="m-nav">
+        <li class="m-item m-plain"><a href="https://lxdguild.com/">HOME</a></li>
+        <li class="m-item m-plain"><a href="https://lxdguild.com/about.html">LXDVERSE</a></li>
+
+        <li class="m-item">
+          <button class="m-head" type="button" data-mdd="academy">
+            ACADEMY <span class="caret"></span>
+          </button>
+          <div class="m-links">
+            <a href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>
+            <a href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>
+            <a href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>
+            <a href="https://lxdguildacademy.com/camtasia/">Camtasia</a>
+            <a href="https://lxdguildacademy.com/storyline/">Storyline 360</a>
+            <a href="https://lxdguildacademy.com/vyond/">Vyond</a>
+          </div>
+        </li>
+
+        <li class="m-item m-plain"><a href="https://lxdguild.com/events.html">EVENTS</a></li>
+        <li class="m-item m-plain"><a href="https://lxdguild.com/contact.html">CONTACT</a></li>
+        <li class="m-item m-plain"><a href="/tools-resources.html">TOOLS & RESOURCES</a></li>
+
+        <li id="mobile-header-auth-slot"></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main class="container page-section">
+  <div class="info-card">
+    <h1>Profile</h1>
+
+    <form id="profile-form">
+      <div class="input-group">
+        <label for="full_name">Full Name</label>
+        <input type="text" id="full_name" name="full_name" required />
+      </div>
+
+      <div class="input-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" disabled />
+      </div>
+
+      <div class="input-group">
+        <label for="membership_type">Membership Type</label>
+        <input type="text" id="membership_type" name="membership_type" disabled />
+      </div>
+
+      <div class="input-group">
+        <label for="pro_expires_at">Pro Expiry Date</label>
+        <input type="text" id="pro_expires_at" name="pro_expires_at" disabled />
+      </div>
+
+      <div class="input-group">
+        <label for="created_at">Member Since</label>
+        <input type="text" id="created_at" name="created_at" disabled />
+      </div>
+
+      <button type="submit" class="primary-btn" id="save-profile-btn">Save Profile</button>
+      <p id="profile-status" style="margin-top:12px;font-weight:600;"></p>
+    </form>
+  </div>
+</main>
+
+<script type="module" src="/js/guard.js"></script>
+<script type="module" src="/js/header.js"></script>
+
+<script type="module">
+  import { supabase } from "/js/supabaseClient.js";
+
+  function formatDate(dateString) {
+    if (!dateString) return "Not applicable";
+    const date = new Date(dateString);
+    if (Number.isNaN(date.getTime())) return "Not applicable";
+
+    return date.toLocaleDateString("en-IN", {
+      day: "2-digit",
+      month: "short",
+      year: "numeric"
+    });
+  }
+
+  function isProActive(member) {
+    if (!member) return false;
+    if (member.membership_type !== "pro") return false;
+    if (!member.pro_expires_at) return false;
+    return new Date(member.pro_expires_at).getTime() > Date.now();
+  }
+
+  function setStatus(message, isError = false) {
+    const el = document.getElementById("profile-status");
+    if (!el) return;
+    el.textContent = message;
+    el.style.color = isError ? "#c62828" : "#127d66";
+  }
+
+  async function getSessionUser() {
+    const { data, error } = await supabase.auth.getSession();
+
+    if (error) {
+      console.error("Session fetch error:", error.message);
+      return null;
+    }
+
+    return data?.session?.user || null;
+  }
+
+  async function loadProfile() {
+    const user = await getSessionUser();
+
+    if (!user) {
+      window.location.href = "/login.html";
+      return null;
+    }
+
+    const { data: member, error } = await supabase
+      .from("members")
+      .select("id, email, full_name, membership_type, created_at, pro_expires_at, membership_updated_at")
+      .eq("id", user.id)
+      .maybeSingle();
+
+    if (error) {
+      console.error("Profile load error:", error.message);
+      setStatus("Unable to load profile.", true);
+      return null;
+    }
+
+    if (!member) {
+      const { data: inserted, error: insertError } = await supabase
+        .from("members")
+        .insert({
+          id: user.id,
+          email: user.email,
+          full_name: user.user_metadata?.full_name || "",
+          membership_type: "free"
+        })
+        .select("id, email, full_name, membership_type, created_at, pro_expires_at, membership_updated_at")
+        .single();
+
+      if (insertError) {
+        console.error("Profile create error:", insertError.message);
+        setStatus("Unable to create profile row.", true);
+        return null;
+      }
+
+      return inserted;
+    }
+
+    return member;
+  }
+
+  function fillForm(member) {
+    document.getElementById("full_name").value = member?.full_name || "";
+    document.getElementById("email").value = member?.email || "";
+    document.getElementById("membership_type").value =
+      member?.membership_type === "pro" && isProActive(member)
+        ? "Pro"
+        : member?.membership_type === "pro"
+        ? "Pro (Expired)"
+        : "Free";
+
+    document.getElementById("pro_expires_at").value = formatDate(member?.pro_expires_at);
+    document.getElementById("created_at").value = formatDate(member?.created_at);
+  }
+
+  async function saveProfile(event) {
+    event.preventDefault();
+
+    const saveBtn = document.getElementById("save-profile-btn");
+    const fullName = document.getElementById("full_name").value.trim();
+    const user = await getSessionUser();
+
+    if (!user) {
+      window.location.href = "/login.html";
+      return;
+    }
+
+    if (!fullName) {
+      setStatus("Please enter your full name.", true);
+      return;
+    }
+
+    try {
+      saveBtn.disabled = true;
+      saveBtn.textContent = "Saving...";
+      setStatus("");
+
+      const { error } = await supabase
+        .from("members")
+        .update({
+          full_name: fullName
+        })
+        .eq("id", user.id);
+
+      if (error) {
+        console.error("Update error:", error.message);
+        setStatus("Unable to save profile.", true);
+        return;
+      }
+
+      await supabase.auth.updateUser({
+        data: { full_name: fullName }
+      });
+
+      setStatus("Profile saved successfully.");
+    } catch (err) {
+      console.error("Save profile error:", err);
+      setStatus("Something went wrong while saving.", true);
+    } finally {
+      saveBtn.disabled = false;
+      saveBtn.textContent = "Save Profile";
+    }
+  }
+
+  document.addEventListener("DOMContentLoaded", async () => {
+    const member = await loadProfile();
+    if (member) {
+      fillForm(member);
+    }
+
+    document.getElementById("profile-form")?.addEventListener("submit", saveProfile);
+  });
+</script>
+</body>
+</html>

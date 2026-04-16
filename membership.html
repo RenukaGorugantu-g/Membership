@@ -1,0 +1,2700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LXD Guild Community Membership</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+  body, html, * {
+  font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial !important;
+              /* default text color */
+}
+
+h1, h2, h3, h4, h5, h6, strong, b {
+  font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial !important;
+  font-weight: 700 !important;
+            /* heading color */
+}
+/* HERO */
+@media (max-width: 767px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: auto;
+    padding: 60px 5%;
+    gap: 30px;
+  }
+  .hero-left, .hero-right {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  .hero-left h1 { font-size: 2.2rem; line-height: 1.2; }
+  .hero-left p { font-size: 1rem; margin-bottom: 24px; }
+  .hero-right iframe { width: 100%; height: 220px; }
+}
+
+/* ANNOUNCEMENT */
+@media (max-width: 600px) {
+  .announcement { padding: 10px 4%; font-size: 0.85rem; }
+}
+
+/* EVENT SECTION */
+@media (max-width: 900px) {
+  .event-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 5%;
+    gap: 30px;
+  }
+  .event-left, .event-right { width: 100%; }
+  .event-left img { width: 100%; height: auto; }
+  .event-right h2 { font-size: 1.8rem; }
+  .event-desc { font-size: 1rem; }
+}
+
+/* LXD COMMUNITY TABS */
+@media (max-width: 900px) {
+  .lxd3-community { padding: 40px 4%; }
+  .lxd3-tabs { gap: 20px; flex-wrap: wrap; }
+  .lxd3-tab { font-size: 0.95rem; }
+  .lxd3-heading-row { flex-direction: column; gap: 10px; text-align: center; }
+  .lxd3-heading-row h2 { font-size: 1.6rem; }
+  .lxd3-arrows { justify-content: center; gap: 10px; }
+  .lxd3-arrow { display: flex !important; width: 40px; height: 40px; }
+  .lxd3-carousel { gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .lxd3-card { flex: 0 0 85%; scroll-snap-align: start; }
+}
+
+/* WHATS NEW SPLIT */
+@media (max-width: 900px) {
+  .whatsnew-grid { grid-template-columns: 1fr; gap: 20px; }
+  .main-feature { height: auto; }
+  .main-feature h3 { font-size: 1.5rem; }
+  .side-card { height: auto; }
+}
+
+/* JOIN COMMUNITY */
+@media (max-width: 800px) {
+  .lxd-join-community { padding: 60px 5%; text-align: center; }
+  .lxd-join-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+  .lxd-join-title { font-size: 1.8rem; }
+  .lxd-join-intro { font-size: 0.95rem; margin-bottom: 40px; }
+}
+
+/* CLIENT TESTIMONIALS */
+@media (max-width: 900px) {
+  .cli88 { padding: 60px 5%; }
+  .cli88-row { flex-direction: column; gap: 24px; }
+  .cli88-col { width: 100%; }
+  .cli88-card { width: 100%; padding: 16px; }
+  .cli88-video-thumb { aspect-ratio: 16/9; }
+  .cli88-title { font-size: 1.6rem; text-align: center; }
+  .cli88-sub { text-align: center; }
+}
+/* Section header */
+.contact77 {
+  background:#fff;
+  max-width: 1300px !important;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: left;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.contact77-head{
+  max-width: 1120px;
+  margin: 0 auto 16px;
+}
+.contact77-badge{
+  display:inline-block;
+  padding:6px 10px;
+  font-size:12px; font-weight:600;
+  color:#1f2937; background:#f5f5f5;
+  border:1px solid #e7e7e7; border-radius:999px;
+}
+.contact77-title{
+  margin:12px 0 6px;
+  font-size: 2rem;
+  line-height:1.1; font-weight:800; color:#111;
+}
+.contact77-sub{
+  margin:0 0 18px;
+  color: #555;
+  font-size: clamp(14px, 2.2vw, 15.5px);
+}
+
+/* Canvas (image background + overlays) */
+.contact77-canvas{
+  position:relative;
+  max-width: 1120px;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow:hidden;
+  box-shadow: var(--c77-shadow);
+  min-height: 420px;
+  display: flex;
+}
+.contact77-bg{
+  position:absolute; inset:0;
+  background: url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?q=80&w=1600&auto=format&fit=crop')
+              center/cover no-repeat;
+  /* gentle vignette */
+  box-shadow: inset 0 -120px 160px rgba(0,0,0,.25);
+}
+/* Black overlay mask */
+.contact77-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6); /* adjust opacity (0.3–0.8) as needed */
+  pointer-events: none; /* allows clicks to pass through */
+}
+/* LEFT overlays */
+.contact77-left{
+  position:relative;
+  display:flex; flex-direction:column; gap:12px;
+  z-index:2;
+  max-width: 340px;
+  justify-content: flex-end;
+}
+
+.contact77-intro{
+  background: rgba(17,17,17,.92);
+  color:#eaeaea;
+  padding:14px 14px;
+  border-radius:10px;
+  backdrop-filter: blur(2px);
+}
+.contact77-intro h3{
+  margin:0 0 6px; font-size:16px; font-weight:700;
+}
+.contact77-intro p{
+  margin:0; font-size:12.8px; line-height:1.45; color:#d7d7d7;
+}
+
+.contact77-tile{
+  display:grid; grid-template-columns: 32px 1fr auto;
+  gap:10px; align-items:center;
+  background:#f6faf9; border:1px solid #e6f1ee;
+  border-radius:10px; padding:12px;
+}
+.contact77-ic{ font-size:20px; }
+.contact77-ct{ font-size:13px; color:#1f2937; line-height:1.35; }
+.contact77-ct a{ color:var(--c77-green); text-decoration:none; }
+.contact77-arrow{ color:#7a7a7a; }
+
+/* FORM card (right floating) */
+.contact77-form{
+  position:relative;
+  /* right: 18px; top: 18px; bottom: 18px; */
+  width: min(520px, 92%);
+  display:flex; flex-direction:column;
+  background: white;
+  border-radius: 10px;
+  border:1px solid #eaeaea;
+  overflow:hidden;
+  z-index:3;
+}
+
+/* Green header bar */
+.contact77-form-head{
+  display:flex; align-items:center; gap:10px;
+  background: #127d66;
+  color:#fff; padding:12px 14px;
+  font-weight:700;
+}
+.contact77-logo{
+  display:inline-grid; place-items:center;
+  width:28px; height:28px; border-radius:6px;
+  background:#fff; color:var(--c77-green); font-weight:800;
+  font-size:13px;
+}
+.contact77-caret{ margin-left:auto; opacity:.9; }
+
+/* Fields grid */
+.contact77-fields{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:10px;
+  padding: 12px;
+}
+.contact77-span2{ grid-column: 1 / -1; }
+
+.contact77-field{
+  display:flex; flex-direction:column; gap:6px;
+  font-size:13px; color:#374151;
+}
+.contact77-field > span{ font-size:11.5px; color:#6b7280; }
+.contact77-field input,
+.contact77-field textarea{
+  width:100%;
+  border:1px solid #e6e6e6;
+  border-radius:6px;
+  padding:10px 10px;
+  font-size:14px; outline:none;
+  background:#fafafa;
+}
+.contact77-field input:focus,
+.contact77-field textarea:focus{
+  border-color:#cfe7e2; box-shadow:0 0 0 3px rgba(18,125,102,.12);
+  background:#fff;
+}
+
+
+/* ========== Responsive stacking ========== */
+@media (max-width: 1020px){
+  .contact77-form{ width: 460px; }
+  .contact77-left{ max-width: 320px; }
+}
+
+@media (max-width: 900px){
+  .contact77-canvas{
+    display:block;
+    min-height: unset;
+    padding-bottom: 16px; /* room for stacked tiles before form */
+  }
+
+  /* Make overlays and form flow naturally one after another */
+  .contact77-left,
+  .contact77-form{
+    position: static;
+    width: 100%;
+    margin: 12px auto 0;
+  }
+
+  .contact77-left{ max-width: 560px; }
+  .contact77-form{ max-width: 560px; }
+
+  .contact77-fields{ grid-template-columns: 1fr; }
+  .contact77-span2{ grid-column: 1; }
+}
+/* Tally embed tweaks (uses existing .contact77-form styles) */
+.contact77-embed-body{
+  flex: 1;
+   padding-inline: clamp(14px, 3vw, 24px); /* side space inside the card */
+  padding-block: clamp(10px, 2vw, 18px);
+  overflow: auto;           /* scroll if Tally needs more height inside the card */
+}
+
+.contact77-iframe{
+  display: block;
+  width: 100%;
+  height: 100%;             /* fill the card height on desktop */
+  min-height: 520px;        /* good visual min height */
+  border: 0;
+  background: transparent;
+}
+/* Let the canvas height be defined by its content */
+.contact77-canvas{
+       /* remove fixed min height */
+  padding: 18px;          /* inner breathing room like before */
+}
+.contact77-embed {
+  max-width: 700px;       /* optional — set your desired width */
+  margin: 0 auto;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.contact77-embed-body {
+  overflow: visible !important;
+  height: auto !important;
+  position: relative;
+}
+
+.contact77-iframe {
+  width: 100%;
+  min-height: 800px;       /* ensures full visibility */
+  border: none;
+  display: block;
+}
+
+/* On desktop/tablet: form is NOT absolute; canvas grows to form height */
+@media (min-width: 901px){
+  .contact77-form{
+    position: relative;   /* was absolute */
+    top: auto; right: auto; bottom: auto; left: auto;
+    margin-left: auto;    /* keep it aligned to the right */
+    width: min(560px, 100%);
+  }
+
+  /* Left overlays can remain absolute; they won't affect height. */
+}
+
+/* Tally embed: let the iframe set its own height (dynamicHeight=1) */
+.contact77-embed-body{
+  flex: 0 0 auto;         /* don't force it to fill remaining height */
+}
+.contact77-iframe{
+  display: block;
+  width: 100%;
+  height: auto;           /* let Tally script control the height */
+  min-height: 520px;      /* sensible initial height before script runs */
+  border: 0;
+  background: transparent;
+}
+
+/* Mobile: your existing stack rules continue to work,
+   but here’s a reminder that the form is already static there */
+@media (max-width: 900px){
+  .contact77-canvas{ padding: 12px; }
+  .contact77-form{ max-width: 560px; margin: 12px auto 0; }
+}
+/* --- Layering: keep bg behind; make children visible above it --- */
+.contact77-canvas{ position: relative; }
+.contact77-bg{ z-index: 0; }
+.contact77-left{ z-index: 2; }
+.contact77-form{ z-index: 1; }
+
+/* --- Remove offsets that push the left column out of view in flex layout --- */
+.contact77-left{
+  position: relative;        /* keep relative if you want, but no offsets */
+  left: auto;
+  bottom: auto;
+  margin: 0;                 /* control spacing with margin/padding instead */
+}
+
+/* Desktop/tablet: side-by-side with a gap; form right-aligned */
+@media (min-width: 901px){
+  .contact77-canvas{
+    display: flex;
+    gap: 16px;
+    align-items: flex-end;    /* left block near bottom if you like */
+    padding: clamp(12px, 3vw, 20px);
+    min-height: unset;        /* let content set height */
+  }
+  .contact77-left{
+    max-width: 340px;
+    /* push inner tiles to the bottom of this column visually */
+    display: flex; flex-direction: column; gap: 12px; margin: 0;
+  }
+  .contact77-form{
+    position: relative;       /* be a flex child, not absolute */
+    width: min(560px, 100%);
+    margin-left: auto;        /* sticks to the right */
+  }
+}
+
+/* Mobile/tablet: stack; full-width; no clipping */
+@media (max-width: 900px){
+  .contact77-canvas{
+    display: flex;
+    flex-direction: column;   /* stack */
+    align-items: stretch;
+    gap: 12px;
+    padding: 12px;            /* breathing room around both blocks */
+  }
+  .contact77-left{
+    width: 100%;
+    max-width: none;
+    position: relative;       /* z-index now applies */
+    z-index: 2;
+  }
+  .contact77-form{
+    position: relative;       /* be in the flow */
+    width: 100%;
+    max-width: none;
+    margin: 0;                /* center naturally in the stacked flow */
+    z-index: 1;
+  }
+  /* If inner scroll was hiding edges, make the embed area non-scrolling */
+  .contact77-embed-body{ overflow: visible; }
+}
+
+:root {
+  --bg-dark: #091737;
+  --text-light: #ffffff;
+  --text-muted: #cde3e1;
+  --accent: #127d66;
+  --divider: rgba(255,255,255,0.2);
+  --radius: 8px;
+  --spacing: 70px;
+}
+
+body {
+  margin: 0;
+font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;  background: #fff;
+  color: var(--text-light);
+}
+
+/* ===== Announcement Bar ===== */
+.announcement {
+  background: var(--bg-dark);
+  color: #e6fffa;
+  padding: 12px 5%;
+  text-align: center;
+  font-weight: 500;
+  border-bottom: 1px solid var(--divider);
+}
+.announcement a {
+  color: var(--accent);
+  text-decoration: underline;
+}
+.announcement a:hover {
+  opacity: 0.9;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+  background: var(--bg-dark);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: var(--spacing) 8%;
+  border-bottom: 1px solid var(--divider);
+  height: 450px;
+  gap: 40px;
+}
+
+.hero-left {
+  flex: 1;
+  min-width: 320px;
+  max-width: 540px;
+}
+
+.hero-left h1 {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.hero-left p {
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+/* Search area */
+.search-area {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+.search-area select,
+.search-area input {
+  padding: 14px;
+  border-radius: var(--radius);
+  border: none;
+  font-size: 1rem;
+  outline: none;
+}
+.search-area select {
+  background: #f2f2f2;
+  color: #222;
+  flex: 0.35;
+}
+.search-area input {
+  flex: 1;
+  background: #fff;
+  color: #333;
+}
+.search-area button {
+  background: #127d66;
+  color: #fff;
+  border: none;
+  border-radius: var(--radius);
+  padding: 14px 18px;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+.search-area button:hover {
+  background: #127d66;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  
+  padding-top: 20px;
+  margin-top: 10px;
+}
+.stats-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #e4f7f3;
+}
+.stats-item i {
+  color: var(--accent);
+  font-size: 1.2rem;
+}
+.stats-item strong {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.1rem;
+  display: block;
+}
+.stats-item span {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+/* Video Section */
+.hero-right {
+  flex: 1;
+  min-width: 320px;
+  max-width: 580px;
+}
+.hero-right iframe {
+  width: 100%;
+  height: 320px;
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .search-area {
+    flex-direction: column;
+  }
+  .stats {
+    justify-content: center;
+    gap: 25px;
+  }
+}
+
+/* === Fireside Section (match Community style) === */
+.fireside-section {
+  max-width: 1200px !important;
+  margin: 60px auto;
+  padding: 0 20px;
+  text-align: left;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.fireside-section h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 10px;
+}
+
+.fireside-section p {
+  font-size: clamp(15px, 1.5vw, 17px);
+  color: #374151;
+  line-height: 1.6;
+  max-width: 700px;
+  margin: 0 0 24px;
+}
+
+/* === Capsule Section (match Community style) === */
+.capsule-section {
+  background: #fff;
+  border-radius: 0;
+  box-shadow: none;
+  padding: clamp(40px, 6vw, 80px) 20px;
+  max-width: 1200px;
+  margin: 60px auto;
+  text-align: left;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.capsule-section__title {
+  color: white !important;
+  font-size: clamp(28px, 4vw, 40px);
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.capsule-section__subtitle {
+  color: #374151;
+  font-size: clamp(15px, 1.5vw, 17px);
+  line-height: 1.6;
+  margin-bottom: 30px;
+  max-width: 700px;
+}
+.hero a:hover {
+  background:#ffffff;
+  color:#0f172a !important;
+  transform:translateY(-2px);
+}
+.member-card__price {
+  font-size: 1.5rem !important;
+  font-weight: 700;
+  color: #fff;
+}
+
+.member-card__price .old-price {
+  text-decoration: line-through;
+  color: #ff6b6b;
+  margin-right: 8px;
+  font-weight: 500;
+  opacity: 0.8;
+  font-size: 1.5rem !important;
+}
+
+.member-card__price .new-price {
+  color: #00dc82; /* or your brand color */
+  font-weight: 700;
+  font-size: 1.5rem !important;
+}
+
+/* Keep your original grid & overlay design */
+/* Fix extra space above membership card on mobile */
+@media (max-width: 768px) {
+  .member-hero__right {
+    margin-top: 0 !important;
+    padding-top: 0 !important;
+  }
+
+  .member-card {
+    margin-top: -150px !important;
+  }
+
+  /* Optional: reduce inner padding slightly */
+  .member-card {
+    padding: 15px !important;
+  }
+}
+
+</style>
+</head>
+<body>
+
+<!-- Announcement -->
+
+
+<!-- Membership Hero Section -->
+<section class="member-hero">
+  <!-- LEFT CONTENT -->
+  <div class="member-hero__left">
+    <span class="member-hero__badge">⭐ Members–Only</span>
+    <h1 class="member-hero__title" style="color: white;">Claim your Unlimited Access</h1>
+    <p class="member-hero__desc">
+      Become a member today and join 1,000+ learning professionals growing their design
+      and facilitation skills with LXD Guild.
+    </p>
+
+    <a href="https://lxdguild.com/login/" class="member-hero__link">
+      Already purchased? Sign In | Sign Up
+    </a>
+  </div>
+
+  <!-- RIGHT MEMBERSHIP CARD -->
+  <div class="member-hero__right">
+  <div class="member-card">
+    <h3 style="color: white;">Unlimited Access</h3>
+    <div class="member-card__price">
+      <!--<span class="old-price">₹999</span>-->
+      <span class="new-price">₹999</span>
+      <span>/year</span>
+    </div>
+    <a href="https://lxdguild.com/signup/" class="member-card__cta" style="color:black !important">
+      Join Now
+    </a>
+    <ul>
+      <li>✔ Access to premium tools & resources</li>
+      <li>✔ Exclusive member community</li>
+    </ul>
+    <div class="member-card__note">
+      💡 Want free resources?
+      <a href="https://lxdguild.com/tools-resources/">Check them here</a>.
+    </div>
+  </div>
+</div>
+</section>
+<style>
+/* === RESET & LAYOUT === */
+.member-hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px 8%;
+  background: linear-gradient(135deg, #0e1630, #081948);
+  color: #ffffff;
+  font-family: "Inter", "Montserrat", sans-serif;
+  flex-wrap: wrap;
+  position: relative;
+  z-index: 1;
+}
+
+/* === LEFT SIDE === */
+.member-hero__left {
+  flex: 1 1 480px;
+  max-width: 600px;
+}
+
+.member-hero__badge {
+  color: #f59e0b;
+  font-weight: 700;
+  font-size: 1rem;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+
+.member-hero__title {
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.member-hero__desc {
+  color: #cde3e1;
+  font-size: 1.15rem;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.member-hero__link {
+  display: inline-block;
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 12px 26px;
+  border: 2px solid #ffffff;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+}
+
+.member-hero__link:hover {
+  background: #ffffff;
+  color: #0f172a;
+}
+
+/* === RIGHT CARD === */
+.member-hero__right {
+  flex: 1 1 360px;
+  display: flex;
+  justify-content: center;
+}
+
+.member-card {
+  background: linear-gradient(160deg, #1d3264, #000);
+  color: #fff;
+  border-radius: 20px;
+  padding: 40px 32px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  max-width: 380px;
+  width: 100%;
+}
+
+.member-card h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.member-card__price {
+  font-size: 2.4rem;
+  font-weight: 800;
+  margin: 10px 0 20px;
+}
+
+.member-card__price span {
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+.member-card__cta {
+  display: inline-block;
+  background: #fff;
+  color: #0f172a;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 0;
+  width: 100%;
+  cursor: pointer;
+  font-size: 1.05rem;
+  margin: 18px 0 24px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.member-card__cta:hover {
+  background: #cde3e1;
+}
+
+.member-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.member-card li {
+  margin-bottom: 8px;
+}
+
+.member-card__note {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.member-card__note a {
+  color: #fff;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 992px) {
+  .member-hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .member-hero__left, .member-hero__right {
+    max-width: 100%;
+  }
+
+  .member-hero__title {
+    font-size: 2.2rem;
+  }
+
+  .member-hero__desc {
+    font-size: 1rem;
+  }
+
+  .member-card {
+    margin-top: 40px;
+  }
+}
+
+/* === RESPONSIVE (TABLET & MOBILE) === */
+@media (max-width: 992px) {
+  .member-hero {
+    flex-direction: column;        /* stack vertically */
+    align-items: center;           /* center align */
+    justify-content: center;
+    text-align: center;
+    padding: 50px 6%;              /* balanced spacing */
+    gap: 20px;                     /* small gap between blocks */
+  }
+
+  .member-hero__left {
+    order: 1;                      /* text + button first */
+    max-width: 100%;
+    margin-bottom: 20px;           /* small space before card */
+  }
+
+  .member-hero__right {
+    order: 2;                      /* ensure card is below */
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  .member-hero__title {
+    font-size: 2.2rem;
+    margin-bottom: 14px;
+  }
+
+  .member-hero__desc {
+    font-size: 1rem;
+    margin-bottom: 20px;
+  }
+
+  .member-card {
+    margin-top: 0;                 /* no extra margin needed */
+    padding: 30px 24px;
+    max-width: 360px;
+  }
+}
+
+/* === MOBILE ONLY (PHONES) === */
+@media (max-width: 767px) {
+  .member-hero {
+    padding: 40px 5%;
+    gap: 16px;
+  }
+
+  .member-hero__title {
+    font-size: 1.9rem;
+    line-height: 1.2;
+  }
+
+  .member-hero__desc {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+
+  .member-card {
+    max-width: 320px;
+    padding: 26px 18px;
+  }
+}
+
+</style>
+
+
+<style>
+
+/* HERO */
+@media (max-width: 1024px) {
+  .hero {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: auto;
+    padding: 60px 5%;
+    gap: 30px;
+  }
+  .hero-left, .hero-right {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+  .hero-left h1 { font-size: 2.2rem; line-height: 1.2; }
+  .hero-left p { font-size: 1rem; margin-bottom: 24px; }
+  .hero-right iframe { width: 100%; height: 220px; }
+}
+
+/* ANNOUNCEMENT */
+@media (max-width: 600px) {
+  .announcement { padding: 10px 4%; font-size: 0.85rem; }
+}
+
+/* EVENT SECTION */
+@media (max-width: 900px) {
+  .event-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 5%;
+    gap: 30px;
+  }
+  .event-left, .event-right { width: 100%; }
+  .event-left img { width: 100%; height: auto; }
+  .event-right h2 { font-size: 1.8rem; }
+  .event-desc { font-size: 1rem; }
+}
+
+/* LXD COMMUNITY TABS */
+@media (max-width: 900px) {
+  .lxd3-community { padding: 40px 4%; }
+  .lxd3-tabs { gap: 20px; flex-wrap: wrap; }
+  .lxd3-tab { font-size: 0.95rem; }
+  .lxd3-heading-row { flex-direction: column; gap: 10px; text-align: center; }
+  .lxd3-heading-row h2 { font-size: 1.6rem; }
+  .lxd3-arrows { justify-content: center; gap: 10px; }
+  .lxd3-arrow { display: flex !important; width: 40px; height: 40px; }
+  .lxd3-carousel { gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; }
+  .lxd3-card { flex: 0 0 85%; scroll-snap-align: start; }
+}
+
+/* WHATS NEW SPLIT */
+@media (max-width: 900px) {
+  .whatsnew-grid { grid-template-columns: 1fr; gap: 20px; }
+  .main-feature { height: auto; }
+  .main-feature h3 { font-size: 1.5rem; }
+  .side-card { height: auto; }
+}
+
+/* JOIN COMMUNITY */
+@media (max-width: 800px) {
+  .lxd-join-community { padding: 60px 5%; text-align: center; }
+  .lxd-join-grid { grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; }
+  .lxd-join-title { font-size: 1.8rem; }
+  .lxd-join-intro { font-size: 0.95rem; margin-bottom: 40px; }
+}
+
+/* CLIENT TESTIMONIALS */
+@media (max-width: 900px) {
+  .cli88 { padding: 60px 5%; }
+  .cli88-row { flex-direction: column; gap: 24px; }
+  .cli88-col { width: 100%; }
+  .cli88-card { width: 100%; padding: 16px; }
+  .cli88-video-thumb { aspect-ratio: 16/9; }
+  .cli88-title { font-size: 1.6rem; text-align: center; }
+  .cli88-sub { text-align: center; }
+}
+
+.event-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 100px 8%;
+  background: #fff;
+  color: #0b2b3b;
+  gap: 60px;
+}
+
+.event-left {
+  flex: 1;
+  min-width: 320px;
+  max-width: 580px;
+}
+
+.event-left img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.event-right {
+  flex: 1;
+  min-width: 320px;
+  max-width: 550px;
+}
+
+.event-intro {
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #0b2b3b;
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-bottom: 10px;
+}
+
+.event-right h2 {
+  font-size: 2.2rem;
+  color: #002b36;
+  font-weight: 800;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.event-desc {
+  color: #374151;
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+.event-btn {
+  background: transparent;
+  border: 2px solid #127d66;
+  color: #0b2b3b;
+  padding: 14px 28px;
+  border-radius: 50px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.event-btn:hover {
+  background: #127d66;
+  color: #fff;
+}
+
+@media(max-width: 900px) {
+  .event-section {
+    flex-direction: column;
+    text-align: center;
+    padding: 70px 5%;
+  }
+  .event-right {
+    max-width: 600px;
+  }
+}
+</style>
+
+<style>
+/* ===================== LXD Join Community ===================== */
+.lxd-join-community {
+  padding: 40px 8%;
+  background: #fff;
+}
+.lxd-join-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.lxd-join-title {
+  font-size: 2.3rem;
+  font-weight: 800;
+  color: #022b23;
+  margin-bottom: 15px;
+  text-align: left;
+}
+.lxd-join-intro {
+  font-size: 1.05rem;
+  color: #444;
+  max-width: 900px;
+  line-height: 1.6;
+  margin-bottom: 60px;
+  text-align: left;
+}
+.lxd-join-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 60px;
+}
+.lxd-join-card {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+  align-items: flex-start;
+}
+.lxd-join-icon {
+  font-size: 2rem;
+  color: #127d66;
+  margin-bottom: 20px;
+}
+.lxd-join-heading {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #022b23;
+  margin-bottom: 12px;
+}
+.lxd-join-text {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.55;
+  margin-bottom: 25px;
+}
+.lxd-join-link {
+  font-weight: 600;
+  font-size: 1rem;
+  color: #022b23;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.25s;
+}
+.lxd-join-link:hover {
+  color: #127d66;
+  gap: 12px;
+}
+.lxd-join-link i {
+  transition: transform 0.25s;
+}
+.lxd-join-link:hover i {
+  transform: translateX(3px);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .lxd-join-grid { grid-template-columns: repeat(2, 1fr); gap: 40px; }
+}
+@media (max-width: 700px) {
+  .lxd-join-grid { grid-template-columns: 1fr; }
+  .lxd-join-title { font-size: 1.9rem; }
+}
+</style>
+</head>
+<body>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<style>
+:root {
+  --brand:#127d66;
+  --text-dark:#0f172a;
+  --text-muted:#6b7280;
+  --bg:#fff;
+}
+
+.lxd3-community {
+  padding:30px 6%;
+  background: #fff;
+}
+.lxd3-tabs {
+  display:flex;justify-content:center;flex-wrap:wrap;gap:60px;
+  border-bottom:1px solid #e5e7eb;margin-bottom:40px;
+  font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial !important; 
+}
+.lxd3-tab {
+  font-weight:600;background:none;border:none;font-size:1rem;
+  padding-bottom:12px;color:#444;position:relative;cursor:pointer;
+}
+.lxd3-tab.active {color:var(--brand);}
+.lxd3-tab.active::after {
+  content:"";position:absolute;left:0;right:0;bottom:-2px;
+  height:3px;background:var(--brand);border-radius:2px;
+}
+.lxd3-heading-row {
+  display:flex;justify-content:space-between;align-items:center;margin-bottom:30px;
+}
+.lxd3-heading-row h2 {font-size:2rem;font-weight:800;margin:0;font-family: 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+.lxd3-arrows {display:flex;gap:10px;}
+.lxd3-arrow {
+  border:none;background:#f3f3f3;width:38px;height:38px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .3s;
+}
+.lxd3-arrow:hover {background:#e0e0e0;}
+.lxd3-carousel-container {position:relative;overflow:hidden;}
+.lxd3-carousel {
+  display:flex;gap:28px;overflow-x:auto;scroll-behavior:smooth;padding-bottom:10px;
+}
+.lxd3-carousel::-webkit-scrollbar {display:none;}
+.lxd3-card {
+  flex:0 0 320px;background:#fff;border-radius:14px;box-shadow:0 4px 14px rgba(0,0,0,.08);
+  overflow:hidden;transition:all .3s;
+}
+.lxd3-card:hover {transform:translateY(-3px);box-shadow:0 6px 18px rgba(0,0,0,.1);}
+.lxd3-card img {width:100%;height:190px;object-fit:cover;}
+.lxd3-card-body {padding:20px;}
+.lxd3-meta {font-size:.85rem;color:var(--text-muted);margin-bottom:8px;}
+.lxd3-card-body h3 {font-size:1.35rem;font-weight:700;margin-bottom:10px;color:black}
+.lxd3-card-body p {font-size:1rem;color:#555;margin-bottom:14px;line-height:1.5;}
+.lxd3-readmore {color:var(--brand);font-weight:600;text-decoration:none;font-size:1rem;}
+.lxd3-readmore:hover {text-decoration:none;}
+.hidden {display:none;}
+@media(max-width:768px){.lxd3-tabs{gap:30px}.lxd3-arrow{display:none}}
+
+/* === Modal for Events === */
+.lxd3-modal {
+  position:fixed;top:0;left:0;width:100%;height:100%;
+  background:rgba(0,0,0,0.8);display:flex;align-items:center;
+  justify-content:center;z-index:9999;visibility:hidden;opacity:0;
+  transition:opacity .3s ease;
+}
+.lxd3-modal.active {visibility:visible;opacity:1;}
+.lxd3-modal-content {
+  position:relative;width:80%;max-width:800px;
+  background:#000;border-radius:12px;overflow:hidden;
+}
+.lxd3-modal-content iframe {width:100%;height:450px;border:none;}
+.lxd3-modal-close {
+  position:absolute;top:10px;right:15px;color:#fff;
+  font-size:28px;cursor:pointer;font-weight:bold;
+}
+/* === Discover Community (final working version) === */
+#discover-community {
+  display: flex;
+  gap: 32px;
+  padding: 40px 5%;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+#discover-community::-webkit-scrollbar {
+  display: none;
+}
+
+/* Title above cards */
+#discover-community-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0 0 24px 5%;
+}
+
+/* Scoped card design */
+#discover-community .lxd3-card {
+  position: relative;
+  flex: 0 0 360px;
+  height: 440px;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.18);
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#discover-community .lxd3-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+#discover-community .lxd3-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(55%);
+  transition: filter 0.4s ease;
+}
+
+#discover-community .lxd3-card:hover img {
+  filter: brightness(75%);
+}
+
+/* Overlay text */
+#discover-community .lxd3-card-body {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  padding: 28px;
+  color: #fff;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.75) 30%, rgba(0, 0, 0, 0) 100%);
+}
+
+#discover-community .lxd3-meta {
+  color: #d1d5db;
+  font-size: 0.85rem;
+  margin-bottom: 6px;
+}
+
+#discover-community .lxd3-card-body h3 {
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-bottom: 12px;
+  color: #fff;
+}
+
+#discover-community .lxd3-card-body p {
+  color: #e5e7eb;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin-bottom: 16px;
+}
+
+#discover-community .lxd3-readmore {
+  color: #9ff1dc;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  border-bottom: 2px solid #9ff1dc;
+  padding-bottom: 2px;
+  transition: all 0.3s ease;
+}
+
+#discover-community .lxd3-readmore:hover {
+  color: #fff;
+  border-color: #fff;
+}
+#discover-community:not(.hidden) {
+  display: flex !important;
+  gap: 32px;
+  padding: 40px 5%;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+/* --- TAB VISIBILITY FIX --- */
+.lxd3-carousel {
+  display: none !important;
+}
+
+.lxd3-carousel:not(.hidden) {
+  display: flex !important;
+}
+
+/* ====== Clients section (namespaced) ====== */
+.cli88-wrap {
+  max-width: 1280px; /* match your theme container width */
+  margin: 0 auto;
+  padding: 0 20px; /* add inner side padding like your theme */
+}
+.cli88 {
+  padding: clamp(40px, 8vw, 80px) 0; /* reduce side padding */
+  background-color: #fafafa;
+}
+
+
+/* header */
+.cli88-badge{
+  display:inline-block; font-size:12px; font-weight:600;
+  padding:6px 10px; border:1px solid #e8e8e8; border-radius:999px; color:#4b5563;
+  background:#f8fafc; margin-bottom:10px;
+}
+.cli88-title{
+  margin:0 0 8px; font-weight:800; line-height:1.08;
+  font-size: clamp(22px, 4.2vw, 34px); color:#111827;
+}
+.cli88-sub{
+  margin:0 0 18px; color:#6b7280; font-size: clamp(14px,1.6vw,16px);
+}
+
+/* layout: 3 columns */
+.cli88-row{
+  display:flex; gap:14px; align-items:stretch;
+}
+.cli88-col{
+  flex:1 1 0; display:flex; flex-direction:column; gap:14px;
+}
+
+/* card */
+.cli88-card{
+  background:#fff; border:1px solid #e9eaee; border-radius:12px;
+  box-shadow: 0 8px 18px rgba(0,0,0,.06);
+  padding:14px; color:#1f2937;
+}
+.cli88-text{ margin:0 0 12px; font-size:1rem; line-height:1.55; color:#253046; }
+
+.cli88-author{ display:flex; align-items:center; gap:10px; }
+.cli88-author img{ width:54px; height:54px; border-radius:50%; object-fit:cover; }
+.cli88-author strong{ display:block; font-size:13px; line-height:1.15; color:#0f172a; }
+.cli88-author span{ display:block; font-size:12px; color:#6b7280; }
+
+/* video card */
+.cli88-card.cli88-video{ padding:0; overflow:hidden; }
+.cli88-video-thumb{
+  position:relative; width:100%;
+  /* 16:9 ratio */
+  aspect-ratio: 16/9;
+  background:#000 center/cover no-repeat;
+}
+.cli88-video-thumb::after{
+  content:""; position:absolute; inset:0;
+  background: linear-gradient(180deg, rgba(0,0,0,.0) 40%, rgba(0,0,0,.35) 100%);
+}
+.cli88-play{
+  position:absolute; left:50%; top:50%; transform:translate(-50%,-50%);
+  z-index:2; width:68px; height:68px; border-radius:50%;
+  border:0; cursor:pointer; color:#fff; font-size:28px; line-height:1;
+  background: #12766d;
+  box-shadow: 0 12px 24px rgba(255,90,33,.35);
+  transition: transform .15s ease;
+}
+.cli88-play:hover{ transform:translate(-50%,-50%) scale(1.05); }
+.cli88-video{ position:relative; }
+.cli88-video-caption{
+  padding:10px 12px; font-weight:700; color:#0f172a; background:#f7fafc; border-top:1px solid #e9eaee;
+}
+
+/* modal */
+.cli88-modal[hidden]{ display:none; }
+.cli88-modal{
+  position:fixed; inset:0; background:rgba(0,0,0,.7);
+  display:flex; align-items:center; justify-content:center; padding:16px; z-index:999;
+}
+.cli88-modal-box{
+  background:#0b0b0b; border-radius:12px; position:relative;
+  width:min(1000px, 90vw); padding:0; box-shadow:0 10px 30px rgba(0,0,0,.4);
+}
+.cli88-close{
+  position:absolute; right:8px; top:8px; width:38px; height:38px;
+  border-radius:50%; border:0; background:#ffffff; color:#111; font-size:22px; cursor:pointer;
+}
+.cli88-iframe-wrap{ width:100%; aspect-ratio:16/9; }
+.cli88-iframe-wrap iframe{ width:100%; height:100%; border:0; }
+
+/* responsive */
+@media (max-width: 900px){
+  .cli88-row{ flex-direction:column; }
+  .cli88-col{ gap:12px; }
+  .cli88-card{ padding:12px; }
+  .cli88-text{ font-size:14px; }
+}
+.cli88-modal[hidden]{ display:none !important; }
+.cli88-modal{ position:fixed; inset:0; background:rgba(0,0,0,.65); display:grid; place-items:center; z-index:9999; }
+
+
+ .fireside-section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.fireside-section h2 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: var(--accent);
+}
+
+.fireside-section p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+.video-container {
+  position: relative;
+  width: 100%;
+  height: 600px; /* adjust as you like */
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+.video-container iframe {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 10px;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .fireside-section {
+    margin: 40px auto;
+  }
+  .fireside-section h2 {
+    font-size: 1.5rem;
+  }
+  .fireside-section p {
+    font-size: 0.95rem;
+  }
+}
+:root {
+  --capsule-bg: #091737;
+  --capsule-card-bg: #112b39;
+  --capsule-accent: #1dd884;
+  --capsule-text: #f0f9ff;
+  --capsule-muted: #94a3b8;
+  --capsule-radius: 16px;
+}
+/* === Section === */
+.capsule-section {
+  background: var(--capsule-bg);
+  border-radius: var(--capsule-radius);
+  padding: 50px 20px;
+  margin: 60px auto;
+  max-width: 1200px;
+  text-align: center;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.3);
+}
+
+.capsule-section__title {
+  color: var(--capsule-accent);
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.capsule-section__subtitle {
+  color: var(--capsule-muted);
+  font-size: 1rem;
+  max-width: 800px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+/* === Grid === */
+.capsule-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.capsule-card {
+  background: var(--capsule-card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+}
+
+.capsule-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+}
+
+.capsule-card img,
+.capsule-card video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.capsule-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.capsule-overlay--active {
+  display: flex;
+}
+
+
+.capsule-overlay--active {
+  display: flex;
+}
+
+.capsule-overlay__content {
+  position: relative;
+  width: 80%;
+  max-width: 800px;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.capsule-overlay__video {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.capsule-overlay__close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: var(--capsule-accent);
+  color: #000;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+/* === Responsive === */
+@media (max-width: 992px) {
+  .capsule-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .capsule-grid {
+    grid-template-columns: 1fr;
+  }
+  .capsule-overlay__content {
+    width: 90%;
+  }
+}
+
+    /* MEMBERSHIP BENEFITS SECTION */
+    .benefits-section {
+      background: linear-gradient(135deg, #091737, #000);
+      color: white;
+      padding: 30px 10%;
+      text-align: left;
+    }
+
+    .benefits-section h2 {
+      font-size: 2.6rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .benefits-section p.subtitle {
+      font-size: 1.2rem;
+      color: #c9f7e2;
+      margin-bottom: 60px;
+    }
+
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 60px 40px;
+    }
+
+    .benefit {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      align-items: flex-start;
+    }
+
+   
+    .benefit i {
+  font-size: 2rem;
+  color: #e6edec !important; /* teal to match your site */
+  margin-bottom: 0.5rem;
+}
+
+
+    .benefit h3 {
+      font-size: 1.2rem;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .benefit p {
+      color: #d1fae5;
+      font-size: 1rem;
+    }
+.lxd3-arrow {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%; /* makes it a perfect circle */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: black;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.lxd3-arrow:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: scale(1.1);
+  color: #0f172a;
+}
+
+.lxd3-arrow i {
+  font-size: 18px;
+  pointer-events: none;
+}
+
+
+</style>
+
+
+<section class="lxd3-community">
+  <br>
+
+  <div class="lxd3-heading-row">
+    <h2 style="color: black;">The Latest in Community</h2>
+   <div class="lxd3-arrows">
+  <button class="lxd3-arrow left">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+      <path fill-rule="evenodd" d="M11.354 1.646a.5.5 0 0 1 0 .708L5.707 8l5.647 5.646a.5.5 0 0 1-.708.708l-6-6a.5.5 0 0 1 0-.708l6-6a.5.5 0 0 1 .708 0z"/>
+    </svg>
+  </button>
+  <button class="lxd3-arrow right">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+      <path fill-rule="evenodd" d="M4.646 1.646a.5.5 0 0 1 .708 0l6 6a.5.5 0 0 1 0 .708l-6 6a.5.5 0 0 1-.708-.708L10.293 8 4.646 2.354a.5.5 0 0 1 0-.708z"/>
+    </svg>
+  </button>
+</div>
+
+  </div>
+
+  <div class="lxd3-carousel-container">
+
+    <!-- What's New -->
+   
+
+    <!-- Latest Posts -->
+    <div class="lxd3-carousel" id="latest-posts">
+      <!--<div class="lxd3-card">-->
+      <!--  <img src="https://oldlxd.lxdguild.com/wp-content/uploads/2024/06/Learning-Experience-Design-570-x-380-px.png" alt="">-->
+      <!--  <div class="lxd3-card-body">-->
+      <!--    <div class="lxd3-meta">June 15, 2024 · LXDGUILD</div>-->
+      <!--    <h3>The Evolution of Learning: Learning Experience Design</h3>-->
+      <!--    <p>In today's fast-changing educational landscape, it's vital to create engaging and effective experiences.</p>-->
+      <!--    <a href="https://oldlxd.lxdguild.com/the-evolution-of-learning-lxd/" class="lxd3-readmore" target="_blank">Read More →</a>-->
+      <!--  </div>-->
+      <!--</div>-->
+
+      <div class="lxd3-card">
+        <img src="https://lxdguild.com/img/Untitled-design-80.webp" alt="">
+        <div class="lxd3-card-body">
+          <div class="lxd3-meta">Aug 14, 2024 · LXDGUILD</div>
+          <h3>Take Online Instructional Design to the Next Level</h3>
+          <p>Advance your instructional design skills with the next generation of learning tools.</p>
+          <a href="https://lxdguild.com/take-online-instructional-design-to-the-next-level-lxd/" class="lxd3-readmore" target="_blank">Read More →</a>
+        </div>
+      </div>
+
+      <div class="lxd3-card">
+        <img src="https://lxdguild.com/img/MASTER-LXD-WITH-THESE-LXD-TOOLS-488-x-325-px.webp" alt="">
+        <div class="lxd3-card-body">
+          <div class="lxd3-meta">Aug 28, 2024 · LXDGUILD</div>
+          <h3>Master LXD with These LXD Tools!</h3>
+          <p>Discover the top LXD tools that elevate your design workflow and learner outcomes.</p>
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7220031623306596352/" class="lxd3-readmore" target="_blank">Read More →</a>
+        </div>
+      </div>
+
+      <div class="lxd3-card">
+        <img src="https://lxdguild.com/img/TOW_Photoshop-488-x-325-px-488-x-325-px.webp" alt="">
+        <div class="lxd3-card-body">
+          <div class="lxd3-meta">Mar 8, 2024 · LXDGUILD</div>
+          <h3>Tips to Use AI in Photoshop</h3>
+          <p>Learn quick ways to power up your creativity using AI features in Photoshop.</p>
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7188806817009881089/" class="lxd3-readmore" target="_blank">Read More →</a>
+        </div>
+      </div>
+
+      <!--<div class="lxd3-card">-->
+      <!--  <img src="https://lxdguild.com/img/TOW_Vyond-1080-x-1080-px-488-x-325-px-488-x-325-px.webp" alt="">-->
+      <!--  <div class="lxd3-card-body">-->
+      <!--    <div class="lxd3-meta">Feb 8, 2024 · LXDGUILD</div>-->
+      <!--    <h3>Unleash Creativity – The World of Vyond</h3>-->
+      <!--    <p>Explore how to bring your ideas to life with dynamic video creation in Vyond.</p>-->
+      <!--    <a href="https://www.linkedin.com/feed/update/urn:li:activity:7175332592164986880/" class="lxd3-readmore" target="_blank">Read More →</a>-->
+      <!--  </div>-->
+      <!--</div>-->
+
+      <div class="lxd3-card">
+        <img src="https://lxdguild.com/img/7-mistakes-ID-makes-and-how-to-avoid-them-.-488-x-325-px.webp" alt="">
+        <div class="lxd3-card-body">
+          <div class="lxd3-meta">Apr 7, 2024 · LXDGUILD</div>
+          <h3>Top 7 Instructional Design Mistakes and How to Avoid Them</h3>
+          <p>Find out how to correct the most common design errors made by new IDs.</p>
+          <a href="https://www.linkedin.com/feed/update/urn:li:activity:7170999037100249088/" class="lxd3-readmore" target="_blank">Read More →</a>
+        </div>
+      </div>
+
+      <div class="lxd3-card">
+        <img src="https://lxdguild.com/img/AR-and-VR-blog-488-x-325-px-488-x-325-px.webp" alt="">
+        <div class="lxd3-card-body">
+          <div class="lxd3-meta">Sep 7, 2024 · Rohith Gande</div>
+          <h3>What is Augmented Reality and Virtual Reality?</h3>
+          <p>Understand the difference between AR and VR and how they shape immersive learning.</p>
+          <a href="https://lxdguild.com/what-is-ar-and-vr-lxd/" class="lxd3-readmore" target="_blank">Read More →</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Discover Community -->
+    <div class="lxd3-carousel hidden" id="discover-community">
+      <div class="lxd3-card">
+        <img src="https://placehold.co/600x400" alt="">
+        <div class="lxd3-card-body">
+          <div class="lxd3-meta">Exclusive Access</div>
+          <h3>Membership for Premium Resources</h3>
+          <p>Unlock exclusive learning tools, webinars, and member-only resources with your annual membership.</p>
+          <a href="https://lxdguild.com/membership" class="lxd3-readmore">Join Now →</a>
+        </div>
+      </div>
+      <div class="lxd3-card">
+        <img src="https://placehold.co/600x400" alt="">
+        <div class="lxd3-card-body">
+          <div class="lxd3-meta">Opportunities</div>
+          <h3>Employer Signup – Post Jobs</h3>
+          <p>Find top L&D professionals or post open roles directly through our employer portal.</p>
+          <a href="https://lxdguild.com/employer-signup" class="lxd3-readmore">Post a Job →</a>
+        </div>
+      </div>
+      <div class="lxd3-card">
+        <img src="https://placehold.co/600x400" alt="">
+        <div class="lxd3-card-body">
+          <div class="lxd3-meta">Connect</div>
+          <h3>Freelancer Hub</h3>
+          <p>Join our freelancer network to showcase your skills, find projects, and grow your portfolio.</p>
+          <a href="https://oldlxd.lxdguild.com/freelancer-hub" class="lxd3-readmore">Explore Hub →</a>
+        </div>
+      </div>
+    </div>
+
+
+  </div>
+</section>
+
+<!-- Modal -->
+<div class="lxd3-modal" id="videoModal">
+  <div class="lxd3-modal-content">
+    <span class="lxd3-modal-close">&times;</span>
+    <iframe id="videoFrame" src="" allowfullscreen></iframe>
+  </div>
+</div>
+
+<script>
+// Tabs
+document.querySelectorAll('.lxd3-tab').forEach(tab=>{
+  tab.addEventListener('click',()=>{
+    document.querySelectorAll('.lxd3-tab').forEach(t=>t.classList.remove('active'));
+    tab.classList.add('active');
+    const id=tab.dataset.tab;
+    document.querySelectorAll('.lxd3-carousel').forEach(c=>c.classList.add('hidden'));
+    document.getElementById(id).classList.remove('hidden');
+  });
+});
+
+// Arrows
+document.querySelectorAll('.lxd3-arrow').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const active=document.querySelector('.lxd3-carousel:not(.hidden)');
+    active.scrollBy({left:btn.classList.contains('left')?-350:350,behavior:'smooth'});
+  });
+});
+
+// Modal video popup
+const modal=document.getElementById('videoModal');
+const frame=document.getElementById('videoFrame');
+const closeBtn=document.querySelector('.lxd3-modal-close');
+
+document.querySelectorAll('#events .lxd3-card').forEach(card=>{
+  card.addEventListener('click',()=>{
+    const videoId=card.dataset.video;
+    frame.src=`https://www.youtube.com/embed/${videoId}?autoplay=1`;
+    modal.classList.add('active');
+  });
+});
+closeBtn.onclick=()=>{modal.classList.remove('active');frame.src="";};
+window.onclick=e=>{if(e.target===modal){modal.classList.remove('active');frame.src="";}};
+</script>
+<section class="fireside-section">
+    <h2>LXD Live Sessions</h2>
+    <p>
+      Join our LXD Live Sessions to connect with learning designers, facilitators, and industry experts who are shaping the future of learning.
+Tune in for inspiring conversations, practical insights, and real-world stories that help you design better learning experiences.
+Don’t miss out on interactive Q&As and thought-leadership sessions designed to fuel your professional growth.
+    </p>
+
+    <div class="video-container">
+      <!-- Replace this YouTube link with your own -->
+      <iframe
+        src="https://www.youtube.com/embed/j6mzeh_7EPg?si=vddw5hwH4eT7DHMf"
+        title="Fireside Live Episode"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+      </iframe>
+    </div>
+  </section>
+
+
+  <!-- MEMBERSHIP BENEFITS SECTION -->
+  <section class="benefits-section">
+    <h2>Membership Benefits.</h2>
+    <p class="subtitle">You'll never want to look elsewhere for your professional learning needs.</p>
+<div class="benefit-grid">
+  <div class="benefit">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="white" viewBox="0 0 24 24">
+      <path d="M12 2l9 7-9 13-9-13 9-7z" />
+    </svg>
+    <h3>Access to Premium Content</h3>
+    <p>Exclusive access to curated L&D materials, research, and templates anytime you need them.</p>
+  </div>
+
+  <div class="benefit">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#fff" viewBox="0 0 24 24">
+      <path d="M19 3H5c-1.1 0-2 .9-2 2v14a2 2 0 002 2h14c1.11 0 2-.9 2-2V5a2 2 0 00-2-2zm-6 14h-2v-2h2v2zm1.07-7.75l-.9.92C12.45 10.9 12 11.5 12 13h-2v-.5c0-.83.45-1.58 1.17-2.08l1.24-1.26A1.49 1.49 0 0012 8.5c-.55 0-1 .45-1 1H9a3 3 0 016 0c0 .83-.34 1.58-.93 2.25z"/>
+    </svg>
+    <h3>Discount on CLXD Courses</h3>
+    <p>Save big on every CLXD course, built to level up your facilitation and design expertise.</p>
+  </div>
+
+  <div class="benefit">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#fff" viewBox="0 0 24 24">
+      <path d="M12 3a9 9 0 00-9 9 9 9 0 0015.39 6.92l3.11 3.11 1.41-1.41-3.11-3.11A9 9 0 0012 3zm0 16a7 7 0 117-7 7 7 0 01-7 7zm-1-10h2v4h-2zm0 6h2v2h-2z"/>
+    </svg>
+    <h3>Fast Access to Webinars & Podcasts</h3>
+    <p>Join live or on-demand expert-led sessions designed to keep you ahead of trends.</p>
+  </div>
+
+  <div class="benefit">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#fff" viewBox="0 0 24 24">
+      <path d="M20 2H4a2 2 0 00-2 2v16l4-4h14a2 2 0 002-2V4a2 2 0 00-2-2zM8 11H6V9h2v2zm4 0h-2V9h2v2zm4 0h-2V9h2v2z"/>
+    </svg>
+    <h3>Event Invitations</h3>
+    <p>Get complimentary invites to conferences, networking events, and workshops.</p>
+  </div>
+
+  <div class="benefit">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#fff" viewBox="0 0 24 24">
+      <path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5s-3 1.34-3 3 1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V20h14v-3.5C15 14.17 10.33 13 8 13zm8 0c-.29 0-.62.02-.97.05C16.27 14.1 18 15.28 18 17V20h4v-3.5c0-2.33-4.67-3.5-6-3.5z"/>
+    </svg>
+    <h3>Exclusive Community</h3>
+    <p>Collaborate and grow within a professional guild of educators, designers, and innovators.</p>
+  </div>
+</div>
+
+  </section>
+
+<section class="capsule-section">
+  <h2 class="capsule-section__title">LXD Spotlight Stories</h2>
+  <p class="capsule-section__subtitle">
+    Share your journey as a learning designer! Record a short video about your latest project, insights, or growth moments.
+    Your story could inspire others and be featured across the LXD Guild community — plus, you’ll earn a Guild Contributor Badge for sharing your experience.
+  </p>
+
+  <!-- === Capsule Grid === -->
+  <div class="capsule-grid">
+    <!-- 12 video capsules -->
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-09-29-at-5.27.56-PM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://oldlxd.lxdguild.com/wp-content/uploads/2025/11/WhatsApp-Video-2025-09-29-at-5.27.56-PM.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-10-15-at-1.08.12-PM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-10-15-at-1.08.12-PM.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/InShot_20251021_120021667.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/InShot_20251021_120021667.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-12.14.40-PM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-12.14.40-PM.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.46-AM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.46-AM.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.35-AM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.35-AM.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.38-AM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.38-AM.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.38-AM-1.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.38-AM-1.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.40-AM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.40-AM.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.41-AM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.41-AM.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.42-AM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.42-AM.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="capsule-card" data-video="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.45-AM.mp4">
+      <video class="capsule-video" muted autoplay loop playsinline>
+        <source src="https://lxdguild.com/img/WhatsApp-Video-2025-11-04-at-10.54.45-AM.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- === Overlay Popup === -->
+<div class="capsule-overlay" id="capsuleOverlay">
+  <div class="capsule-overlay__content">
+    <button class="capsule-overlay__close" id="closeOverlay">✕</button>
+    <video id="popupVideo" controls></video>
+  </div>
+</div>
+
+<style>
+.capsule-section {
+  padding: 60px 20px;
+  text-align: center;
+  color: #fff;
+  background: radial-gradient(circle at top left, #0e1630, #081124);
+}
+.capsule-section__title {
+  font-size: 2rem;
+  margin-bottom: 12px;
+}
+.capsule-section__subtitle {
+  font-size: 1rem;
+  color: #cfcfcf;
+  max-width: 720px;
+  margin: 0 auto 40px;
+  line-height: 1.6;
+}
+.capsule-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  justify-content: center;
+}
+.capsule-card {
+  border-radius: 16px;
+  overflow: hidden;
+  height: 200px;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+}
+.capsule-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.4);
+}
+.capsule-video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  border-radius: inherit;
+}
+
+/* === Overlay Fix === */
+.capsule-overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.85);
+  display: none;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* ✅ only one visible state */
+.capsule-overlay.active {
+  display: flex;
+}
+
+.capsule-overlay__content {
+  position: relative;
+  width: 85%;
+  max-width: 800px;
+  background: #000;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.capsule-overlay__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 50%;
+  width: 34px;
+  height: 34px;
+  font-size: 20px;
+  cursor: pointer;
+  font-weight: 700;
+  z-index: 10;
+}
+#popupVideo {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* === Responsive === */
+@media (max-width: 992px) {
+  .capsule-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .capsule-grid {
+    grid-template-columns: 1fr;
+  }
+  .capsule-card {
+    height: 180px;
+  }
+}
+</style>
+
+<script>
+const overlay = document.getElementById("capsuleOverlay");
+const popupVideo = document.getElementById("popupVideo");
+const closeOverlay = document.getElementById("closeOverlay");
+
+document.querySelectorAll(".capsule-card").forEach(card => {
+  card.addEventListener("click", () => {
+    const videoSrc = card.getAttribute("data-video");
+    popupVideo.src = videoSrc;
+    overlay.classList.add("active");
+    popupVideo.play().catch(() => {}); // prevent error if autoplay blocked
+  });
+});
+
+closeOverlay.addEventListener("click", () => {
+  overlay.classList.remove("active");
+  popupVideo.pause();
+  popupVideo.src = "";
+});
+
+overlay.addEventListener("click", e => {
+  if (e.target === overlay) {
+    overlay.classList.remove("active");
+    popupVideo.pause();
+    popupVideo.src = "";
+  }
+});
+</script>
+
+</script>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const modal   = document.querySelector('.cli88-modal');
+  const iframe  = document.getElementById('cli88-yt');
+  const closeBtn= document.querySelector('.cli88-close');
+
+  // default video ID (you can override per-button with data-yt="VIDEO_ID")
+  const DEFAULT_YT_ID = 'j6mzeh_7EPg';
+
+  const buildSrc = id =>
+    `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&modestbranding=1&playsinline=1`;
+
+  function openModal(id){
+    if (!modal || !iframe) return;
+    // remove the hidden attribute so CSS can show it
+    modal.removeAttribute('hidden');
+    document.body.style.overflow = 'hidden';
+    // set src on the next frame to ensure paint
+    requestAnimationFrame(() => { iframe.src = buildSrc(id || DEFAULT_YT_ID); });
+  }
+
+  function closeModal(){
+    if (!modal || !iframe) return;
+    modal.setAttribute('hidden', '');
+    document.body.style.overflow = '';
+    iframe.src = ''; // stop playback
+  }
+
+  // OPEN: delegate so clicks on inner icons/spans also work
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.cli88-play');
+    if (!btn) return;
+    e.preventDefault();
+    const videoId = btn.dataset.yt || DEFAULT_YT_ID;
+    openModal(videoId);
+  });
+
+  // CLOSE handlers
+  closeBtn?.addEventListener('click', closeModal);
+  modal?.addEventListener('click', (e) => {
+    if (e.target === modal) closeModal(); // backdrop click
+  });
+  window.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeModal();
+  });
+});
+</script>
+
+<!--<section class="mls-mentors-section">-->
+<!--  <h2 class="mls-mentors-title">Our Mentors</h2>-->
+
+<!--  <div class="mls-mentors-grid">-->
+
+    <!-- Card 1 -->
+<!--    <div class="mls-mentor-card">-->
+<!--      <div class="mls-mentor-image-wrapper">-->
+<!--        <img src="https://via.placeholder.com/400x450" alt="Mentor" class="mls-mentor-image">-->
+<!--        <div class="mls-mentor-overlay"></div>-->
+<!--        <div class="mls-mentor-info">-->
+<!--          <h3 class="mls-mentor-name">John Doe</h3>-->
+<!--          <p class="mls-mentor-role">Learning Strategist</p>-->
+<!--        </div>-->
+<!--      </div>-->
+<!--    </div>-->
+
+    <!-- Duplicate & edit for 9 total cards -->
+
+<!--    <div class="mls-mentor-card">-->
+<!--      <div class="mls-mentor-image-wrapper">-->
+<!--        <img src="https://via.placeholder.com/400x450" alt="Mentor" class="mls-mentor-image">-->
+<!--        <div class="mls-mentor-overlay"></div>-->
+<!--        <div class="mls-mentor-info">-->
+<!--          <h3 class="mls-mentor-name">Jane Smith</h3>-->
+<!--          <p class="mls-mentor-role">UX Consultant</p>-->
+<!--        </div>-->
+<!--      </div>-->
+<!--    </div>-->
+
+<!--    <div class="mls-mentor-card">-->
+<!--      <div class="mls-mentor-image-wrapper">-->
+<!--        <img src="https://via.placeholder.com/400x450" alt="Mentor" class="mls-mentor-image">-->
+<!--        <div class="mls-mentor-overlay"></div>-->
+<!--        <div class="mls-mentor-info">-->
+<!--          <h3 class="mls-mentor-name">Arun Kumar</h3>-->
+<!--          <p class="mls-mentor-role">Instructional Designer</p>-->
+<!--        </div>-->
+<!--      </div>-->
+<!--    </div>-->
+
+    <!-- Add remaining 6 -->
+<!--  </div>-->
+<!--</section>-->
+<style>
+    /* ==== SECTION WRAPPER ==== */
+.mls-mentors-section {
+  max-width: 1100px;
+  margin: 50px auto;
+  padding: 0 20px;
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.mls-mentors-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 35px;
+  color: #111;
+}
+
+/* ==== GRID ==== */
+.mls-mentors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+/* ==== INDIVIDUAL CARD ==== */
+.mls-mentor-card {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+}
+
+.mls-mentor-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 360px;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.mls-mentor-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ==== GRADIENT OVERLAY ==== */
+.mls-mentor-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 45%;
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0) 0%,
+    rgba(0,0,0,0.55) 100%
+  );
+  pointer-events: none;
+}
+
+/* ==== TEXT INFO ==== */
+.mls-mentor-info {
+  position: absolute;
+  bottom: 15px;
+  left: 20px;
+  color: white;
+}
+
+.mls-mentor-name {
+  font-size: 18px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.mls-mentor-role {
+  font-size: 14px;
+  margin: 2px 0 0;
+}
+
+/* ==== RESPONSIVE BREAKPOINTS ==== */
+@media (max-width: 900px) {
+  .mls-mentors-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .mls-mentors-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mls-mentor-image-wrapper {
+    height: 300px;
+  }
+}
+
+</style>
+
+<!--<section class="mls-review-section">-->
+<!--  <h2 class="mls-review-title">What Our Clients Say</h2>-->
+
+<!--  <div class="mls-review-carousel-wrapper">-->
+<!--    <button class="mls-review-arrow mls-review-prev">&#10094;</button>-->
+
+<!--    <div class="mls-review-carousel">-->
+      
+      <!-- CARD 1 -->
+<!--      <div class="mls-review-card">-->
+<!--        <img src="https://via.placeholder.com/80" class="mls-review-img" alt="Client">-->
+<!--        <h3 class="mls-review-name">Aditi Sharma</h3>-->
+<!--        <p class="mls-review-role">Product Manager</p>-->
+<!--        <div class="mls-review-stars">★★★★★</div>-->
+<!--        <p class="mls-review-text">-->
+<!--          Maple delivered exactly what we needed—high-quality, on-time, and with great communication.-->
+<!--        </p>-->
+<!--      </div>-->
+
+      <!-- CARD 2 -->
+<!--      <div class="mls-review-card">-->
+<!--        <img src="https://via.placeholder.com/80" class="mls-review-img" alt="Client">-->
+<!--        <h3 class="mls-review-name">Rahul Verma</h3>-->
+<!--        <p class="mls-review-role">HR Lead</p>-->
+<!--        <div class="mls-review-stars">★★★★★</div>-->
+<!--        <p class="mls-review-text">-->
+<!--          Their instructional design quality is outstanding. The team understood our needs perfectly.-->
+<!--        </p>-->
+<!--      </div>-->
+
+      <!-- CARD 3 -->
+<!--      <div class="mls-review-card">-->
+<!--        <img src="https://via.placeholder.com/80" class="mls-review-img" alt="Client">-->
+<!--        <h3 class="mls-review-name">Sarah Johnson</h3>-->
+<!--        <p class="mls-review-role">Learning Director</p>-->
+<!--        <div class="mls-review-stars">★★★★★</div>-->
+<!--        <p class="mls-review-text">-->
+<!--          Loved the experience. Smooth workflow, creative ideas, and excellent execution.-->
+<!--        </p>-->
+<!--      </div>-->
+
+      <!-- CARD 4 -->
+<!--      <div class="mls-review-card">-->
+<!--        <img src="https://via.placeholder.com/80" class="mls-review-img" alt="Client">-->
+<!--        <h3 class="mls-review-name">Mohammed Ali</h3>-->
+<!--        <p class="mls-review-role">CEO</p>-->
+<!--        <div class="mls-review-stars">★★★★★</div>-->
+<!--        <p class="mls-review-text">-->
+<!--          Definitely recommending Maple to others. Exceptional team and solid results.-->
+<!--        </p>-->
+<!--      </div>-->
+
+<!--    </div>-->
+
+<!--    <button class="mls-review-arrow mls-review-next">&#10095;</button>-->
+<!--  </div>-->
+<!--</section>-->
+
+<style>
+    .mls-review-section {
+  padding: 60px 20px;
+  background: #f5f5f5;
+  text-align: center;
+  overflow: hidden;
+}
+
+.mls-review-title {
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: 700;
+  color: #081948;
+}
+
+/* Carousel wrapper */
+.mls-review-carousel-wrapper {
+  position: relative;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Carousel track */
+.mls-review-carousel {
+  display: flex;
+  gap: 20px;
+  overflow: hidden;
+  scroll-behavior: smooth;
+  cursor: grab;
+}
+
+/* Cards */
+.mls-review-card {
+  max-width: 25%;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.mls-review-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.mls-review-name {
+  margin: 5px 0;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.mls-review-role {
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.mls-review-stars {
+  color: #FFD700;
+  font-size: 18px;
+  margin-bottom: 15px;
+}
+
+.mls-review-text {
+  font-size: 15px;
+  color: #444;
+}
+
+/* Arrows */
+.mls-review-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #12766d;
+  color: #ffffff;
+  border: none;
+  padding: 12px 18px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.mls-review-prev { left: -10px; }
+.mls-review-next { right: -10px; }
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .mls-review-card {
+    min-width: 80%;
+  }
+
+  .mls-review-prev { left: 0; }
+  .mls-review-next { right: 0; }
+}
+
+@media (max-width: 600px) {
+  .mls-review-card {
+    min-width: 100%;
+  }
+}
+
+</style>
+
+<script>
+const mlsCarousel = document.querySelector('.mls-review-carousel');
+const mlsCards = document.querySelectorAll('.mls-review-card');
+let isDown = false;
+let startX, scrollLeft;
+
+// DRAG FUNCTIONALITY
+mlsCarousel.addEventListener('mousedown', (e) => {
+  isDown = true;
+  mlsCarousel.classList.add('grabbing');
+  startX = e.pageX - mlsCarousel.offsetLeft;
+  scrollLeft = mlsCarousel.scrollLeft;
+});
+
+mlsCarousel.addEventListener('mouseleave', () => {
+  isDown = false;
+  mlsCarousel.classList.remove('grabbing');
+});
+
+mlsCarousel.addEventListener('mouseup', () => {
+  isDown = false;
+  mlsCarousel.classList.remove('grabbing');
+});
+
+mlsCarousel.addEventListener('mousemove', (e) => {
+  if (!isDown) return;
+  e.preventDefault();
+  const x = e.pageX - mlsCarousel.offsetLeft;
+  const walk = (x - startX) * 2;
+  mlsCarousel.scrollLeft = scrollLeft - walk;
+});
+
+// ARROWS
+document.querySelector('.mls-review-next').onclick = () => {
+  mlsCarousel.scrollLeft += mlsCards[0].offsetWidth + 20;
+};
+
+document.querySelector('.mls-review-prev').onclick = () => {
+  mlsCarousel.scrollLeft -= mlsCards[0].offsetWidth + 20;
+};
+
+// INFINITE LOOPING (auto-reset)
+mlsCarousel.addEventListener('scroll', () => {
+  if (mlsCarousel.scrollLeft + mlsCarousel.clientWidth >= mlsCarousel.scrollWidth - 5) {
+    mlsCarousel.scrollLeft = 0;
+  }
+});
+</script>
+
+
+
+ <!-- Contact Section -->
+    <section class="contact77" aria-labelledby="contact77-title">
+  <div class="contact77-head">
+    <h2 id="contact77-title" class="contact77-title">Ready to Move Forward?</h2>
+    <p class="contact77-sub">
+      Seeking clarity, growth, or transformation? We’re here to help.
+    </p>
+  </div>
+
+  <!-- Canvas with background image -->
+  <div class="contact77-canvas">
+    <div class="contact77-bg" role="img" aria-label="Office background image"></div>
+
+    <!-- Left overlays -->
+    <div class="contact77-left">
+      <div class="contact77-intro">
+        <h3 style="color:#ffffff;">Have an Idea or a Challenge?</h3>
+        <p>
+          Fill the form and let’s discuss how we can assist you achieve your
+          objectives with solutions as per your needs.
+        </p>
+      </div>
+
+      <div class="contact77-tile">
+        <div class="contact77-ic">📞</div>
+        <div class="contact77-ct">
+          <strong>Call us at:</strong><br>
+          <a href="tel:+916303662055">+91 6303662055</a>
+        </div>
+        <span class="contact77-arrow">↗</span>
+      </div>
+
+      <div class="contact77-tile">
+        <div class="contact77-ic">📍</div>
+        <div class="contact77-ct">
+          <strong>Visit us at:</strong><br>
+          Ravi Colony, Trimulgherry, Secunderabad, Telangana 500015
+        </div>
+        <span class="contact77-arrow">↗</span>
+      </div>
+    </div>
+
+    <!-- Right: form card -->
+    <form class="contact77-form" action="#" method="post">
+      <!-- Right: Tally embed -->
+<div class="contact77-form contact77-embed" role="region" aria-label="Contact form">
+  <div class="contact77-form-head">
+    <span class="contact77-logo" aria-hidden="true">LXD</span>
+    <strong>Book a free consultation</strong>
+    <span class="contact77-caret" aria-hidden="true">▾</span>
+  </div>
+
+  <div class="contact77-embed-body">
+    <iframe
+      class="contact77-iframe"
+      data-tally-src="https://tally.so/embed/mVgY5J?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1"
+      title="Book a free consultation"
+      loading="lazy"
+      width="100%"
+      height="600"
+      frameborder="0"
+      marginheight="0"
+      marginwidth="0">
+    </iframe>
+  </div>
+</div>
+
+<!-- Tally auto-resize script -->
+<script async src="https://tally.so/widgets/embed.js"></script>
+<script>
+  // Fallback: ensure src is set if the embed script hasn't loaded yet
+  window.addEventListener('load', function () {
+    if (window.Tally && typeof Tally.loadEmbeds === 'function') {
+      Tally.loadEmbeds();
+    } else {
+      document.querySelectorAll('iframe[data-tally-src]').forEach(function (el) {
+        if (!el.src) el.src = el.dataset.tallySrc;
+      });
+    }
+  });
+</script>
+
+
+    </form>
+  </div>
+</section>
+
+    
+</body>
+</html>

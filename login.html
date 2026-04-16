@@ -1,0 +1,650 @@
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--<head>-->
+<!--  <meta charset="UTF-8" />-->
+<!--  <meta name="viewport" content="width=device-width, initial-scale=1.0" />-->
+<!--  <title>Login | LXD Guild</title>-->
+<!--  <link rel="stylesheet" href="/css/header-membership.css" />-->
+<!--  <link rel="stylesheet" href="/css/member-pages.css" />-->
+<!--</head>-->
+<!--<body>-->
+
+<!-- paste header markup here -->
+<!--<header class="site-header" id="siteHeader">-->
+<!--  <div class="header-inner">-->
+
+<!--    <a class="brand" href="https://lxdguild.com/">-->
+<!--      <img src="https://lxdguild.com/img/z-1.webp" alt="LXD Guild Logo" />-->
+<!--      <strong style="display:none;" id="logoFallback">LXD Guild</strong>-->
+<!--    </a>-->
+
+<!--    <ul class="nav" id="desktopNav">-->
+<!--      <li><a class="nav-link" href="https://lxdguild.com/">HOME</a></li>-->
+<!--      <li><a class="nav-link" href="https://lxdguild.com/about.html">LXDVERSE</a></li>-->
+
+<!--      <li class="has-dd mega">-->
+<!--        <a class="nav-link" href="#" data-dd="academy">ACADEMY <span class="caret"></span></a>-->
+
+<!--        <div class="dropdown mega-menu">-->
+<!--          <div class="mega-grid">-->
+<!--            <div class="mega-col">-->
+<!--              <div class="mega-title">Explore Academy</div>-->
+<!--              <div class="mega-rule"></div>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>-->
+<!--            </div>-->
+
+<!--            <div class="mega-col">-->
+<!--              <div class="mega-title">Our Courses</div>-->
+<!--              <div class="mega-rule"></div>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/camtasia/">Camtasia</a>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/storyline/">Storyline 360</a>-->
+<!--              <a class="mega-link" href="https://lxdguildacademy.com/vyond/">Vyond</a>-->
+<!--            </div>-->
+<!--          </div>-->
+<!--        </div>-->
+<!--      </li>-->
+
+<!--      <li><a class="nav-link" href="https://lxdguild.com/events.html">EVENTS</a></li>-->
+<!--      <li><a class="nav-link" href="https://lxdguild.com/contact.html">CONTACT</a></li>-->
+<!--      <li><a class="nav-link" href="/tools-resources.html">TOOLS & RESOURCES</a></li>-->
+<!--    </ul>-->
+
+<!--    <div class="header-actions" id="site-header-auth"></div>-->
+
+<!--    <button class="hamburger" id="hamburger" aria-label="Open menu" type="button">-->
+<!--      <span></span><span></span><span></span>-->
+<!--    </button>-->
+<!--  </div>-->
+
+<!--  <div class="mobile-drawer" id="mobileDrawer">-->
+<!--    <div class="mobile-inner">-->
+<!--      <ul class="m-nav">-->
+<!--        <li class="m-item m-plain"><a href="https://lxdguild.com/">HOME</a></li>-->
+<!--        <li class="m-item m-plain"><a href="https://lxdguild.com/about.html">LXDVERSE</a></li>-->
+
+<!--        <li class="m-item">-->
+<!--          <button class="m-head" type="button" data-mdd="academy">-->
+<!--            ACADEMY <span class="caret"></span>-->
+<!--          </button>-->
+<!--          <div class="m-links">-->
+<!--            <a href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>-->
+<!--            <a href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>-->
+<!--            <a href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>-->
+<!--            <a href="https://lxdguildacademy.com/camtasia/">Camtasia</a>-->
+<!--            <a href="https://lxdguildacademy.com/storyline/">Storyline 360</a>-->
+<!--            <a href="https://lxdguildacademy.com/vyond/">Vyond</a>-->
+<!--          </div>-->
+<!--        </li>-->
+
+<!--        <li class="m-item m-plain"><a href="https://lxdguild.com/events.html">EVENTS</a></li>-->
+<!--        <li class="m-item m-plain"><a href="https://lxdguild.com/contact.html">CONTACT</a></li>-->
+<!--        <li class="m-item m-plain"><a href="/tools-resources.html">TOOLS & RESOURCES</a></li>-->
+
+<!--        <li id="mobile-header-auth-slot"></li>-->
+<!--      </ul>-->
+<!--    </div>-->
+<!--  </div>-->
+<!--</header>-->
+
+<!--<main class="auth-wrap">-->
+<!--  <section class="auth-card">-->
+<!--    <h1>Welcome Back</h1>-->
+<!--    <p>Log in to access your member dashboard and resources.</p>-->
+
+<!--    <form id="login-form">-->
+<!--      <div class="input-group">-->
+<!--        <label>Email</label>-->
+<!--        <input type="email" name="email" required />-->
+<!--      </div>-->
+<!--      <div class="input-group">-->
+<!--        <label>Password</label>-->
+<!--        <input type="password" name="password" required />-->
+<!--      </div>-->
+<!--      <button type="submit" class="primary-btn">Login</button>-->
+<!--    </form>-->
+<!--  </section>-->
+<!--</main>-->
+
+<!--<script type="module" src="/js/header.js"></script>-->
+<!--<script type="module" src="/js/auth.js"></script>-->
+<!--</body>-->
+<!--</html>-->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login | LXD Guild</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #091737;
+      --green: #34cd2f;
+      --green-dark: #28a823;
+      --white: #ffffff;
+      --muted: #cde3e1;
+      --card-bg: rgba(255,255,255,0.04);
+      --border: rgba(255,255,255,0.1);
+      --input-bg: rgba(255,255,255,0.06);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background: var(--navy);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* ── HEADER ── */
+    .site-header {
+      background: rgba(9,23,55,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+    .header-inner {
+      max-width: 1200px;
+      margin: auto;
+      padding: 14px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand img { height: 40px; width: auto; display: block; }
+    .nav { display: flex; gap: 24px; list-style: none; align-items: center; }
+    .nav-link {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+      color: var(--muted);
+      padding: 8px 12px;
+      border-radius: 999px;
+      transition: color .2s, background .2s;
+    }
+    .nav-link:hover { color: var(--white); background: rgba(255,255,255,0.06); }
+    .caret {
+      display: inline-block;
+      width: 8px; height: 8px;
+      border-right: 1.5px solid currentColor;
+      border-bottom: 1.5px solid currentColor;
+      transform: rotate(45deg);
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .has-dd { position: relative; }
+    .dropdown {
+      position: absolute;
+      top: 48px; left: 0;
+      background: #0d2146;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+      min-width: 220px;
+      display: none;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+    }
+    .has-dd:hover .dropdown { display: block; }
+    .dropdown a {
+      display: block;
+      padding: 10px 14px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+      border-radius: 8px;
+      transition: background .2s, color .2s;
+    }
+    .dropdown a:hover { background: rgba(52,205,47,0.1); color: var(--green); }
+    .mega { position: static; }
+    .dropdown.mega-menu {
+      left: 50%; transform: translateX(-50%);
+      width: min(800px, 90vw);
+      padding: 0;
+    }
+    .mega-grid {
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 0; padding: 28px 28px 20px;
+    }
+    .mega-col:first-child { border-right: 1px solid var(--border); padding-right: 28px; }
+    .mega-col:last-child { padding-left: 28px; }
+    .mega-title { font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--green); margin-bottom: 14px; }
+    .mega-rule { height: 1px; background: var(--border); margin-bottom: 14px; }
+    .mega-link { display: block; padding: 10px 4px; font-size: 14px; font-weight: 500; color: var(--muted); transition: color .2s; border-radius: 6px; }
+    .mega-link:hover { color: var(--white); padding-left: 8px; }
+    .header-actions { display: flex; gap: 10px; }
+    .btn-outline {
+      padding: 9px 20px;
+      border: 1.5px solid var(--border);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--white);
+      background: transparent;
+      cursor: pointer;
+      font-family: 'Montserrat', sans-serif;
+      transition: all .2s;
+    }
+    .btn-outline:hover { border-color: var(--green); color: var(--green); }
+    .btn-green {
+      padding: 9px 20px;
+      border: 1.5px solid var(--green);
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--navy);
+      background: var(--green);
+      cursor: pointer;
+      font-family: 'Montserrat', sans-serif;
+      transition: all .2s;
+    }
+    .btn-green:hover { background: var(--green-dark); border-color: var(--green-dark); }
+    .hamburger { display: none; background: none; border: 1px solid var(--border); color: var(--white); width: 40px; height: 40px; border-radius: 10px; cursor: pointer; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+    .hamburger span { width: 18px; height: 2px; background: var(--white); display: block; border-radius: 2px; }
+    .mobile-drawer { display: none; background: #0d2146; border-top: 1px solid var(--border); }
+    .mobile-inner { padding: 16px 24px 24px; }
+    .m-nav { list-style: none; }
+    .m-item { border-bottom: 1px solid var(--border); }
+    .m-item a, .m-head { display: block; padding: 14px 4px; font-size: 14px; font-weight: 600; color: var(--muted); background: none; border: none; width: 100%; text-align: left; cursor: pointer; font-family: 'Montserrat', sans-serif; }
+    .m-links { display: none; padding: 0 4px 10px; }
+    .m-links a { display: block; padding: 10px 14px; font-size: 13px; color: var(--muted); }
+    .m-item.open .m-links { display: block; }
+
+    @media(max-width: 900px) {
+      .nav, .header-actions { display: none; }
+      .hamburger { display: flex; }
+      .mobile-drawer.show { display: block; }
+    }
+
+    /* ── PAGE BACKGROUND ── */
+    .page-bg {
+      flex: 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 24px;
+      overflow: hidden;
+    }
+
+    .page-bg::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse 60% 50% at 20% 50%, rgba(52,205,47,0.07) 0%, transparent 70%),
+        radial-gradient(ellipse 50% 60% at 80% 30%, rgba(9,23,55,0.8) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    /* Grid texture */
+    .page-bg::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
+      background-size: 60px 60px;
+      pointer-events: none;
+    }
+
+    /* ── SPLIT LAYOUT ── */
+    .split-wrap {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      max-width: 960px;
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      overflow: hidden;
+      box-shadow: 0 40px 80px rgba(0,0,0,0.5);
+    }
+
+    /* Left panel — brand side */
+    .brand-panel {
+      background: linear-gradient(135deg, #0d2146 0%, #091737 60%, #061025 100%);
+      padding: 56px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+    .brand-panel::before {
+      content: '';
+      position: absolute;
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(52,205,47,0.15) 0%, transparent 70%);
+      bottom: -80px; right: -80px;
+    }
+    .brand-panel .logo img { height: 36px; }
+    .brand-panel .tagline {
+      margin-top: 40px;
+    }
+    .brand-panel .tagline h2 {
+      font-size: 2rem;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+    .brand-panel .tagline h2 span { color: var(--green); }
+    .brand-panel .tagline p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+    .brand-stats {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      margin-top: 40px;
+    }
+    .stat-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .stat-icon {
+      width: 36px; height: 36px;
+      border-radius: 10px;
+      background: rgba(52,205,47,0.12);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      flex-shrink: 0;
+    }
+    .stat-text strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--white);
+    }
+    .stat-text span {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    /* Right panel — form side */
+    .form-panel {
+      background: #ffffff;
+      padding: 56px 48px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .form-panel .form-header {
+      margin-bottom: 36px;
+    }
+    .form-panel .eyebrow {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 10px;
+    }
+    .form-panel h1 {
+      font-size: 1.9rem;
+      font-weight: 800;
+      color: #091737;
+      margin-bottom: 8px;
+    }
+    .form-panel .sub {
+      font-size: 0.9rem;
+      color: #6b7280;
+    }
+
+    .input-group {
+      margin-bottom: 20px;
+    }
+    .input-group label {
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      color: #374151;
+      margin-bottom: 8px;
+    }
+    .input-group input {
+      width: 100%;
+      padding: 14px 16px;
+      background: #f8fafc;
+      border: 1.5px solid #e5e7eb;
+      border-radius: 12px;
+      font-size: 14px;
+      font-family: 'Montserrat', sans-serif;
+      color: #111827;
+      transition: border-color .2s, box-shadow .2s;
+      outline: none;
+    }
+    .input-group input:focus {
+      border-color: var(--green);
+      box-shadow: 0 0 0 3px rgba(52,205,47,0.12);
+    }
+
+    .forgot-link {
+      text-align: right;
+      margin-top: -10px;
+      margin-bottom: 24px;
+    }
+    .forgot-link a {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--green-dark);
+    }
+    .forgot-link a:hover { text-decoration: underline; }
+
+    .submit-btn {
+      width: 100%;
+      padding: 15px;
+      background: var(--green);
+      border: none;
+      border-radius: 12px;
+      font-size: 15px;
+      font-weight: 700;
+      font-family: 'Montserrat', sans-serif;
+      color: var(--navy);
+      cursor: pointer;
+      transition: background .2s, transform .15s;
+      letter-spacing: 0.3px;
+    }
+    .submit-btn:hover { background: var(--green-dark); transform: translateY(-1px); }
+    .submit-btn:active { transform: translateY(0); }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 24px 0;
+    }
+    .divider::before, .divider::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: #e5e7eb;
+    }
+    .divider span { font-size: 12px; color: #9ca3af; font-weight: 600; }
+
+    .signup-nudge {
+      text-align: center;
+      font-size: 13px;
+      color: #6b7280;
+    }
+    .signup-nudge a { font-weight: 700; color: var(--navy); }
+    .signup-nudge a:hover { color: var(--green-dark); }
+
+    @media(max-width: 720px) {
+      .split-wrap { grid-template-columns: 1fr; }
+      .brand-panel { padding: 36px 28px; }
+      .brand-panel .tagline h2 { font-size: 1.5rem; }
+      .form-panel { padding: 36px 28px; }
+    }
+  </style>
+</head>
+<body>
+
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a class="brand" href="https://lxdguild.com/">
+      <img src="https://lxdguild.com/img/z-1.webp" alt="LXD Guild Logo" />
+    </a>
+    <ul class="nav" id="desktopNav">
+      <li><a class="nav-link" href="https://lxdguild.com/">HOME</a></li>
+      <li><a class="nav-link" href="https://lxdguild.com/about.html">LXDVERSE</a></li>
+      <li class="has-dd mega">
+        <a class="nav-link" href="#">ACADEMY <span class="caret"></span></a>
+        <div class="dropdown mega-menu">
+          <div class="mega-grid">
+            <div class="mega-col">
+              <div class="mega-title">Explore Academy</div>
+              <div class="mega-rule"></div>
+              <a class="mega-link" href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>
+            </div>
+            <div class="mega-col">
+              <div class="mega-title">Our Courses</div>
+              <div class="mega-rule"></div>
+              <a class="mega-link" href="https://lxdguildacademy.com/camtasia/">Camtasia</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/storyline/">Storyline 360</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/vyond/">Vyond</a>
+            </div>
+          </div>
+        </div>
+      </li>
+      <li><a class="nav-link" href="https://lxdguild.com/events.html">EVENTS</a></li>
+      <li><a class="nav-link" href="https://lxdguild.com/contact.html">CONTACT</a></li>
+      <li><a class="nav-link" href="/tools-resources.html">TOOLS & RESOURCES</a></li>
+    </ul>
+    <div class="header-actions" id="site-header-auth">
+      <a href="/signup.html"><button class="btn-outline">Sign Up</button></a>
+      <a href="/login.html"><button class="btn-green">Login</button></a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-inner">
+      <ul class="m-nav">
+        <li class="m-item"><a href="https://lxdguild.com/">HOME</a></li>
+        <li class="m-item"><a href="https://lxdguild.com/about.html">LXDVERSE</a></li>
+        <li class="m-item">
+          <button class="m-head">ACADEMY <span class="caret"></span></button>
+          <div class="m-links">
+            <a href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>
+            <a href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>
+            <a href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>
+            <a href="https://lxdguildacademy.com/camtasia/">Camtasia</a>
+            <a href="https://lxdguildacademy.com/storyline/">Storyline 360</a>
+            <a href="https://lxdguildacademy.com/vyond/">Vyond</a>
+          </div>
+        </li>
+        <li class="m-item"><a href="https://lxdguild.com/events.html">EVENTS</a></li>
+        <li class="m-item"><a href="https://lxdguild.com/contact.html">CONTACT</a></li>
+        <li class="m-item"><a href="/tools-resources.html">TOOLS & RESOURCES</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<div class="page-bg">
+  <div class="split-wrap">
+
+    <!-- Left: Brand panel -->
+    <div class="brand-panel">
+      <div class="logo">
+        <img src="https://lxdguild.com/img/z-1.webp" alt="LXD Guild" />
+      </div>
+      <div class="tagline">
+        <h2>Welcome back to the <span>Guild</span></h2>
+        <p>India's largest Learning Experience Design community — where L&D professionals grow, connect, and lead.</p>
+      </div>
+      <div class="brand-stats">
+        <div class="stat-row">
+          <div class="stat-icon">👥</div>
+          <div class="stat-text">
+            <strong>7,750+ Members</strong>
+            <span>Active L&D professionals</span>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-icon">🎯</div>
+          <div class="stat-text">
+            <strong>30+ Events</strong>
+            <span>Webinars, workshops & more</span>
+          </div>
+        </div>
+        <div class="stat-row">
+          <div class="stat-icon">📚</div>
+          <div class="stat-text">
+            <strong>Free Resources</strong>
+            <span>Tools, templates & downloads</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Form panel -->
+    <div class="form-panel">
+      <div class="form-header">
+        <p class="eyebrow">Member Portal</p>
+        <h1>Welcome Back</h1>
+        <p class="sub">Log in to access your dashboard and exclusive resources.</p>
+      </div>
+
+      <form id="login-form">
+        <div class="input-group">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="you@example.com" required />
+        </div>
+        <div class="input-group">
+          <label>Password</label>
+          <input type="password" name="password" placeholder="••••••••" required />
+        </div>
+        <div class="forgot-link">
+          <a href="#">Forgot password?</a>
+        </div>
+        <button type="submit" class="submit-btn">Login to My Account</button>
+      </form>
+
+      <div class="divider"><span>OR</span></div>
+
+      <p class="signup-nudge">
+        Not a member yet? <a href="/signup.html">Create a free account →</a>
+      </p>
+    </div>
+
+  </div>
+</div>
+
+<script type="module" src="/js/header.js"></script>
+<script type="module" src="/js/auth.js"></script>
+<script>
+  document.getElementById('hamburger')?.addEventListener('click', () => {
+    document.getElementById('mobileDrawer')?.classList.toggle('show');
+  });
+  document.querySelectorAll('.m-head').forEach(btn => {
+    btn.addEventListener('click', () => btn.closest('.m-item').classList.toggle('open'));
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard | LXD Guild</title>
+  <link rel="stylesheet" href="/css/header-membership.css" />
+  <link rel="stylesheet" href="/css/member-pages.css" />
+</head>
+<body data-auth="true">
+
+<!-- paste header markup here -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+
+    <a class="brand" href="https://lxdguild.com/">
+      <img src="https://lxdguild.com/img/z-1.webp" alt="LXD Guild Logo" />
+      <strong style="display:none;" id="logoFallback">LXD Guild</strong>
+    </a>
+
+    <ul class="nav" id="desktopNav">
+      <li><a class="nav-link" href="https://lxdguild.com/">HOME</a></li>
+      <li><a class="nav-link" href="https://lxdguild.com/about.html">LXDVERSE</a></li>
+
+      <li class="has-dd mega">
+        <a class="nav-link" href="#" data-dd="academy">ACADEMY <span class="caret"></span></a>
+
+        <div class="dropdown mega-menu">
+          <div class="mega-grid">
+            <div class="mega-col">
+              <div class="mega-title">Explore Academy</div>
+              <div class="mega-rule"></div>
+              <a class="mega-link" href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>
+            </div>
+
+            <div class="mega-col">
+              <div class="mega-title">Our Courses</div>
+              <div class="mega-rule"></div>
+              <a class="mega-link" href="https://lxdguildacademy.com/camtasia/">Camtasia</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/storyline/">Storyline 360</a>
+              <a class="mega-link" href="https://lxdguildacademy.com/vyond/">Vyond</a>
+            </div>
+          </div>
+        </div>
+      </li>
+
+      <li><a class="nav-link" href="https://lxdguild.com/events.html">EVENTS</a></li>
+      <li><a class="nav-link" href="https://lxdguild.com/contact.html">CONTACT</a></li>
+      <li><a class="nav-link" href="/tools-resources.html">TOOLS & RESOURCES</a></li>
+    </ul>
+
+    <div class="header-actions" id="site-header-auth"></div>
+
+    <button class="hamburger" id="hamburger" aria-label="Open menu" type="button">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="mobile-drawer" id="mobileDrawer">
+    <div class="mobile-inner">
+      <ul class="m-nav">
+        <li class="m-item m-plain"><a href="https://lxdguild.com/">HOME</a></li>
+        <li class="m-item m-plain"><a href="https://lxdguild.com/about.html">LXDVERSE</a></li>
+
+        <li class="m-item">
+          <button class="m-head" type="button" data-mdd="academy">
+            ACADEMY <span class="caret"></span>
+          </button>
+          <div class="m-links">
+            <a href="https://lxdguildacademy.com/mastering-ai-in-instructional-design/">AI In Instructional Design</a>
+            <a href="https://lxdguildacademy.com/certified-learning-experience-designerclxd/">CLXD Bootcamp</a>
+            <a href="https://lxdguildacademy.com/id-authoring-tools/">ID Authoring Tools</a>
+            <a href="https://lxdguildacademy.com/camtasia/">Camtasia</a>
+            <a href="https://lxdguildacademy.com/storyline/">Storyline 360</a>
+            <a href="https://lxdguildacademy.com/vyond/">Vyond</a>
+          </div>
+        </li>
+
+        <li class="m-item m-plain"><a href="https://lxdguild.com/events.html">EVENTS</a></li>
+        <li class="m-item m-plain"><a href="https://lxdguild.com/contact.html">CONTACT</a></li>
+        <li class="m-item m-plain"><a href="/tools-resources.html">TOOLS & RESOURCES</a></li>
+
+        <li id="mobile-header-auth-slot"></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main class="container page-section">
+  <div class="info-card">
+    <h1>Member Dashboard</h1>
+    <p>You are logged in.</p>
+    <button id="logout-btn" class="secondary-btn">Logout</button>
+  </div>
+</main>
+
+<script type="module" src="/js/guard.js"></script>
+<script type="module" src="/js/header.js"></script>
+<script type="module" src="/js/auth.js"></script>
+</body>
+</html>
